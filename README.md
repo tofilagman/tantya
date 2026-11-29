@@ -4,30 +4,34 @@ Every setup the Tantya Elliott Wave engine produces on 20 Binance pairs (1h, 4h)
 
 Rules: enter at the price when the signal is published; stop beyond the invalidation level (+½ ATR); take profit at TP1; a candle touching both counts as the stop; closed at market after 50 candles. Net R deducts 0.1% taker fees on entry and exit. Not financial advice — an out-of-sample test before launch found **no edge** after fees.
 
-Updated 2026-11-28T03:52 UTC · since 2026-10-12
+Updated 2026-11-29T10:15 UTC · since 2026-10-12
 
 | | Closed | Open | Hit rate | Avg R | Avg net R | Total net R | Max DD (R) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| **All** | 504 | 15 | 22% | -0.27 | -0.42 | -212.1 | 215.8 |
-| 1h | 413 | 11 | 24% | -0.21 | -0.38 | -156.3 | 160.1 |
+| **All** | 506 | 17 | 22% | -0.26 | -0.41 | -205.0 | 215.8 |
+| 1h | 415 | 13 | 24% | -0.20 | -0.36 | -149.3 | 160.1 |
 | 4h | 91 | 4 | 17% | -0.54 | -0.61 | -55.7 | 55.7 |
 | Evidence strong | 66 | 2 | 14% | -0.54 | -0.75 | -49.8 | 49.8 |
-| Evidence mixed | 164 | 5 | 27% | -0.22 | -0.39 | -63.2 | 63.6 |
-| Evidence weak | 274 | 8 | 21% | -0.24 | -0.36 | -99.1 | 103.6 |
+| Evidence mixed | 165 | 6 | 27% | -0.21 | -0.37 | -61.3 | 63.6 |
+| Evidence weak | 275 | 9 | 22% | -0.22 | -0.34 | -93.9 | 103.6 |
 
 ## Latest signals
 
 | Published (UTC) | Pair | TF | Side | Entry | Stop | TP1 | Wave | Evidence | Status | Net R |
 |---|---|---|---|---:|---:|---:|---|---|---|---:|
+| 2026-11-29T10:15 | SUIUSDT | 1h | long | 0.6406 | 0.635025 | 0.646964 | 4 | mixed | open | — |
+| 2026-11-29T10:15 | XLMUSDT | 1h | long | 0.1206 | 0.120200 | 0.122276 | 4 | weak | open | — |
+| 2026-11-29T10:15 | AVAXUSDT | 1h | long | 6.296 | 6.27932 | 6.39021 | 4 | weak | open | — |
+| 2026-11-29T10:15 | SOLUSDT | 1h | long | 69.55 | 69.0468 | 70.5797 | A | mixed | open | — |
 | 2026-11-27T21:13 | HBARUSDT | 1h | long | 0.05402 | 0.0482693 | 0.0604400 | C | weak | open | — |
-| 2026-11-27T21:13 | UNIUSDT | 1h | short | 4.834 | 4.96589 | 4.58000 | C | mixed | open | — |
+| 2026-11-27T21:13 | UNIUSDT | 1h | short | 4.834 | 4.96589 | 4.58000 | C | mixed | target | +1.85 |
 | 2026-11-27T21:13 | NEARUSDT | 1h | short | 3.046 | 3.19132 | 2.83300 | 3 | weak | open | — |
 | 2026-11-27T21:13 | BCHUSDT | 1h | long | 206.9 | 189.471 | 231.200 | 3 | weak | open | — |
 | 2026-11-27T21:13 | LINKUSDT | 1h | long | 9.365 | 8.41139 | 10.3540 | 3 | weak | open | — |
 | 2026-11-27T21:13 | ADAUSDT | 1h | long | 0.1493 | 0.134725 | 0.164000 | 3 | weak | open | — |
 | 2026-11-27T21:13 | ETHUSDT | 1h | short | 1667.55 | 1764.35 | 1566.41 | 3 | mixed | open | — |
 | 2026-11-27T21:13 | BTCUSDT | 1h | short | 59859.84 | 62544.5 | 57103.1 | C | mixed | open | — |
-| 2026-11-27T12:05 | SUIUSDT | 1h | short | 0.688 | 0.696193 | 0.644278 | 1 | weak | open | — |
+| 2026-11-27T12:05 | SUIUSDT | 1h | short | 0.688 | 0.696193 | 0.644278 | 1 | weak | target | +5.17 |
 | 2026-11-27T12:05 | UNIUSDT | 4h | short | 4.894 | 5.38286 | 3.98500 | 3 | weak | open | — |
 | 2026-11-27T12:05 | UNIUSDT | 1h | short | 4.894 | 4.96232 | 4.78264 | A | mixed | target | +1.49 |
 | 2026-11-27T12:05 | BCHUSDT | 1h | long | 210.6 | 203.036 | 226.300 | 3 | weak | stopped | -1.05 |
@@ -65,9 +69,5 @@ Updated 2026-11-28T03:52 UTC · since 2026-10-12
 | 2026-11-22T15:14 | DOGEUSDT | 1h | short | 0.05523 | 0.0562836 | 0.0533850 | B | mixed | stopped | -1.11 |
 | 2026-11-21T23:08 | HBARUSDT | 1h | short | 0.0514 | 0.0525989 | 0.0501550 | B | mixed | stopped | -1.09 |
 | 2026-11-21T23:08 | AAVEUSDT | 1h | long | 97.54 | 90.3714 | 107.490 | C | weak | expired | -0.02 |
-| 2026-11-21T23:08 | SUIUSDT | 1h | short | 0.6458 | 0.659164 | 0.621650 | B | mixed | stopped | -1.10 |
-| 2026-11-21T23:08 | UNIUSDT | 1h | short | 4.734 | 5.49579 | 3.52300 | 3 | weak | expired | -0.17 |
-| 2026-11-21T23:08 | XLMUSDT | 1h | short | 0.1286 | 0.130661 | 0.124900 | B | mixed | stopped | -1.13 |
-| 2026-11-21T23:08 | BCHUSDT | 1h | short | 199.1 | 201.975 | 190.350 | B | mixed | stopped | -1.14 |
 
 All signals: [signals.json](signals.json) · totals: [summary.json](summary.json)
