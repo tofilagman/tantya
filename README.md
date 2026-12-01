@@ -4,15 +4,15 @@ Every setup the Tantya Elliott Wave engine produces on 20 Binance pairs (1h, 4h)
 
 Rules: enter at the price when the signal is published; stop beyond the invalidation level (+½ ATR); take profit at TP1; a candle touching both counts as the stop; closed at market after 50 candles. Net R deducts 0.1% taker fees on entry and exit. Not financial advice — an out-of-sample test before launch found **no edge** after fees.
 
-Updated 2026-11-30T01:54 UTC · since 2026-10-12
+Updated 2026-12-01T01:51 UTC · since 2026-10-12
 
 | | Closed | Open | Hit rate | Avg R | Avg net R | Total net R | Max DD (R) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| **All** | 524 | 11 | 24% | -0.22 | -0.37 | -193.1 | 215.8 |
-| 1h | 433 | 7 | 26% | -0.15 | -0.32 | -137.3 | 160.1 |
+| **All** | 525 | 10 | 24% | -0.22 | -0.36 | -191.4 | 215.8 |
+| 1h | 434 | 6 | 26% | -0.15 | -0.31 | -135.7 | 160.1 |
 | 4h | 91 | 4 | 17% | -0.54 | -0.61 | -55.7 | 55.7 |
 | Evidence strong | 67 | 2 | 15% | -0.49 | -0.71 | -47.5 | 49.8 |
-| Evidence mixed | 170 | 2 | 29% | -0.16 | -0.32 | -55.2 | 63.6 |
+| Evidence mixed | 171 | 1 | 29% | -0.15 | -0.31 | -53.5 | 63.6 |
 | Evidence weak | 287 | 7 | 23% | -0.19 | -0.32 | -90.4 | 103.6 |
 
 ## Latest signals
@@ -26,7 +26,7 @@ Updated 2026-11-30T01:54 UTC · since 2026-10-12
 | 2026-11-29T19:11 | LTCUSDT | 1h | short | 44.33 | 44.8139 | 43.6850 | B | weak | target | +1.15 |
 | 2026-11-29T19:11 | DOTUSDT | 1h | short | 0.645 | 0.654321 | 0.621808 | 5 | strong | target | +2.35 |
 | 2026-11-29T19:11 | AVAXUSDT | 1h | short | 6.528 | 6.85586 | 5.99300 | 3 | weak | open | — |
-| 2026-11-29T19:11 | TRXUSDT | 1h | short | 0.2992 | 0.302232 | 0.293526 | 5 | mixed | open | — |
+| 2026-11-29T19:11 | TRXUSDT | 1h | short | 0.2992 | 0.302232 | 0.293526 | 5 | mixed | target | +1.68 |
 | 2026-11-29T19:11 | DOGEUSDT | 1h | short | 0.05832 | 0.0590239 | 0.0570150 | B | weak | target | +1.69 |
 | 2026-11-29T19:11 | XRPUSDT | 1h | short | 0.9503 | 0.991704 | 0.883200 | 3 | weak | open | — |
 | 2026-11-29T19:11 | SOLUSDT | 1h | short | 72.66 | 73.2857 | 71.0050 | B | weak | target | +2.42 |

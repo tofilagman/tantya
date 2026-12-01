@@ -147,7 +147,9 @@
   "candleOpen": "2026-11-29T19:00:00.000Z",
   "madeAt": "2026-11-29T19:11:32.853257Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "target",
+  "exit": 0.29352560000000005,
+  "closedAt": "2026-12-01T00:00:00.000Z"
  },
  {
   "symbol": "DOGEUSDT",
