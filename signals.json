@@ -177,7 +177,9 @@
   "candleOpen": "2026-12-03T18:00:00.000Z",
   "madeAt": "2026-12-03T18:07:15.488647Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "stopped",
+  "exit": 494.61321428571426,
+  "closedAt": "2026-12-04T09:00:00.000Z"
  },
  {
   "symbol": "ETHUSDT",
@@ -709,7 +711,9 @@
   "candleOpen": "2026-12-01T19:00:00.000Z",
   "madeAt": "2026-12-01T19:07:54.857951Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "expired",
+  "exit": 0.282,
+  "closedAt": "2026-12-03T21:00:00.000Z"
  },
  {
   "symbol": "ADAUSDT",
@@ -1565,7 +1569,9 @@
   "candleOpen": "2026-11-26T00:00:00.000Z",
   "madeAt": "2026-11-26T00:16:35.280411Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "stopped",
+  "exit": 0.8481821428571429,
+  "closedAt": "2026-12-03T20:00:00.000Z"
  },
  {
   "symbol": "SOLUSDT",
