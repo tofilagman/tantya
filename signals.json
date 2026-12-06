@@ -15,7 +15,9 @@
   "candleOpen": "2026-12-05T19:00:00.000Z",
   "madeAt": "2026-12-05T19:14:01.301988Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "stopped",
+  "exit": 2.86625,
+  "closedAt": "2026-12-05T22:00:00.000Z"
  },
  {
   "symbol": "XLMUSDT",

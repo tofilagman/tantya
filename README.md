@@ -4,22 +4,22 @@ Every setup the Tantya Elliott Wave engine produces on 20 Binance pairs (1h, 4h)
 
 Rules: enter at the price when the signal is published; stop beyond the invalidation level (+½ ATR); take profit at TP1; a candle touching both counts as the stop; closed at market after 50 candles. Net R deducts 0.1% taker fees on entry and exit. Not financial advice — an out-of-sample test before launch found **no edge** after fees.
 
-Updated 2026-12-05T19:14 UTC · since 2026-10-12
+Updated 2026-12-06T01:39 UTC · since 2026-10-12
 
 | | Closed | Open | Hit rate | Avg R | Avg net R | Total net R | Max DD (R) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| **All** | 576 | 5 | 26% | -0.17 | -0.31 | -179.4 | 215.8 |
-| 1h | 472 | 5 | 29% | -0.09 | -0.25 | -118.6 | 160.1 |
+| **All** | 577 | 4 | 26% | -0.17 | -0.31 | -180.5 | 215.8 |
+| 1h | 473 | 4 | 29% | -0.10 | -0.25 | -119.7 | 160.1 |
 | 4h | 104 | 0 | 18% | -0.51 | -0.58 | -60.8 | 62.0 |
 | Evidence strong | 73 | 0 | 20% | -0.33 | -0.54 | -39.5 | 49.8 |
-| Evidence mixed | 189 | 4 | 32% | -0.11 | -0.26 | -49.0 | 63.6 |
+| Evidence mixed | 190 | 3 | 31% | -0.11 | -0.26 | -50.0 | 64.6 |
 | Evidence weak | 314 | 1 | 24% | -0.17 | -0.29 | -91.0 | 103.6 |
 
 ## Latest signals
 
 | Published (UTC) | Pair | TF | Side | Entry | Stop | TP1 | Wave | Evidence | Status | Net R |
 |---|---|---|---|---:|---:|---:|---|---|---|---:|
-| 2026-12-05T19:14 | NEARUSDT | 1h | short | 2.746 | 2.86625 | 2.61866 | 1 | mixed | open | — |
+| 2026-12-05T19:14 | NEARUSDT | 1h | short | 2.746 | 2.86625 | 2.61866 | 1 | mixed | stopped | -1.05 |
 | 2026-12-05T19:14 | XLMUSDT | 1h | short | 0.1088 | 0.121464 | 0.0861000 | 3 | weak | open | — |
 | 2026-12-05T19:14 | BCHUSDT | 1h | long | 153.9 | 146.721 | 175.811 | A | mixed | open | — |
 | 2026-12-05T19:14 | LTCUSDT | 1h | long | 31.86 | 30.6321 | 36.6881 | A | mixed | open | — |
