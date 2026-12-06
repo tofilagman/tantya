@@ -1,5 +1,203 @@
 [
  {
+  "symbol": "HBARUSDT",
+  "frame": "h1",
+  "side": "long",
+  "entry": 0.05068,
+  "stop": 0.04133964285714285,
+  "tp1": 0.06180000000000001,
+  "tp2": 0.07015536000000001,
+  "count": "Impulse ↑ · wave 3 in progress",
+  "wave": "3",
+  "score": 0.6085,
+  "evidence": 0.6,
+  "adx": 31.79,
+  "candleOpen": "2026-12-06T19:00:00.000Z",
+  "madeAt": "2026-12-06T19:14:54.695495Z",
+  "engine": "5288a7a",
+  "status": "open"
+ },
+ {
+  "symbol": "AAVEUSDT",
+  "frame": "h1",
+  "side": "short",
+  "entry": 83.61,
+  "stop": 86.78357142857143,
+  "tp1": 78.435,
+  "tp2": 76.64022,
+  "count": "Impulse ↓ · wave B in progress",
+  "wave": "B",
+  "score": 0.7882,
+  "evidence": 0.4,
+  "adx": 34.3,
+  "candleOpen": "2026-12-06T19:00:00.000Z",
+  "madeAt": "2026-12-06T19:14:54.695495Z",
+  "engine": "5288a7a",
+  "status": "open"
+ },
+ {
+  "symbol": "SUIUSDT",
+  "frame": "h1",
+  "side": "long",
+  "entry": 0.5875,
+  "stop": 0.5828357142857143,
+  "tp1": 0.5955,
+  "tp2": 0.5973644,
+  "count": "Impulse ↑ · wave B in progress",
+  "wave": "B",
+  "score": 0.68,
+  "evidence": 0.5,
+  "adx": 22.79,
+  "candleOpen": "2026-12-06T19:00:00.000Z",
+  "madeAt": "2026-12-06T19:14:54.695495Z",
+  "engine": "5288a7a",
+  "status": "open"
+ },
+ {
+  "symbol": "XLMUSDT",
+  "frame": "h1",
+  "side": "short",
+  "entry": 0.118,
+  "stop": 0.12298571428571428,
+  "tp1": 0.1117388,
+  "tp2": 0.10546119999999999,
+  "count": "Impulse ↑ · wave A in progress",
+  "wave": "A",
+  "score": 0.8209,
+  "evidence": 0.8,
+  "adx": 30.75,
+  "candleOpen": "2026-12-06T19:00:00.000Z",
+  "madeAt": "2026-12-06T19:14:54.695495Z",
+  "engine": "5288a7a",
+  "status": "open"
+ },
+ {
+  "symbol": "LINKUSDT",
+  "frame": "h1",
+  "side": "short",
+  "entry": 7.518,
+  "stop": 7.7552142857142865,
+  "tp1": 7.2780000000000005,
+  "tp2": 7.1788799999999995,
+  "count": "Impulse ↓ · wave B in progress",
+  "wave": "B",
+  "score": 0.5942,
+  "evidence": 0.4,
+  "adx": 22.06,
+  "candleOpen": "2026-12-06T19:00:00.000Z",
+  "madeAt": "2026-12-06T19:14:54.695495Z",
+  "engine": "5288a7a",
+  "status": "open"
+ },
+ {
+  "symbol": "ADAUSDT",
+  "frame": "h1",
+  "side": "long",
+  "entry": 0.1283,
+  "stop": 0.127225,
+  "tp1": 0.12985,
+  "tp2": 0.1302158,
+  "count": "Impulse ↑ · wave B in progress",
+  "wave": "B",
+  "score": 0.6817,
+  "evidence": 0.5,
+  "adx": 25.67,
+  "candleOpen": "2026-12-06T19:00:00.000Z",
+  "madeAt": "2026-12-06T19:14:54.695495Z",
+  "engine": "5288a7a",
+  "status": "open"
+ },
+ {
+  "symbol": "DOGEUSDT",
+  "frame": "h1",
+  "side": "short",
+  "entry": 0.04916,
+  "stop": 0.05039071428571428,
+  "tp1": 0.04679142,
+  "tp2": 0.04485858,
+  "count": "Impulse ↑ · wave A in progress",
+  "wave": "A",
+  "score": 0.9012,
+  "evidence": 0.6,
+  "adx": 33.03,
+  "candleOpen": "2026-12-06T19:00:00.000Z",
+  "madeAt": "2026-12-06T19:14:54.695495Z",
+  "engine": "5288a7a",
+  "status": "open"
+ },
+ {
+  "symbol": "XRPUSDT",
+  "frame": "h1",
+  "side": "short",
+  "entry": 0.7683,
+  "stop": 0.7922821428571429,
+  "tp1": 0.7326048000000001,
+  "tp2": 0.6996,
+  "count": "Correction ↑ · ABC complete",
+  "wave": "1",
+  "score": 0.5449,
+  "evidence": 0.2,
+  "adx": 25.33,
+  "candleOpen": "2026-12-06T19:00:00.000Z",
+  "madeAt": "2026-12-06T19:14:54.695495Z",
+  "engine": "5288a7a",
+  "status": "open"
+ },
+ {
+  "symbol": "SOLUSDT",
+  "frame": "h1",
+  "side": "short",
+  "entry": 61.6,
+  "stop": 63.510714285714286,
+  "tp1": 56.202,
+  "tp2": 52.0,
+  "count": "Correction ↑ · ABC complete",
+  "wave": "1",
+  "score": 0.6583,
+  "evidence": 0.2,
+  "adx": 30.58,
+  "candleOpen": "2026-12-06T19:00:00.000Z",
+  "madeAt": "2026-12-06T19:14:54.695495Z",
+  "engine": "5288a7a",
+  "status": "open"
+ },
+ {
+  "symbol": "ETHUSDT",
+  "frame": "h1",
+  "side": "short",
+  "entry": 1444.44,
+  "stop": 1476.2210714285713,
+  "tp1": 1353.97,
+  "tp2": 1327.82828,
+  "count": "Impulse ↓ · wave B in progress",
+  "wave": "B",
+  "score": 0.7112,
+  "evidence": 0.4,
+  "adx": 30.53,
+  "candleOpen": "2026-12-06T19:00:00.000Z",
+  "madeAt": "2026-12-06T19:14:54.695495Z",
+  "engine": "5288a7a",
+  "status": "open"
+ },
+ {
+  "symbol": "BTCUSDT",
+  "frame": "h1",
+  "side": "short",
+  "entry": 46099.0,
+  "stop": 47730.04464285714,
+  "tp1": 44073.59,
+  "tp2": 43308.780080000004,
+  "count": "Impulse ↓ · wave B in progress",
+  "wave": "B",
+  "score": 0.8921,
+  "evidence": 0.4,
+  "adx": 29.01,
+  "candleOpen": "2026-12-06T19:00:00.000Z",
+  "madeAt": "2026-12-06T19:14:54.695495Z",
+  "engine": "5288a7a",
+  "status": "open"
+ },
+ {
   "symbol": "AAVEUSDT",
   "frame": "h1",
   "side": "short",
@@ -15,7 +213,9 @@
   "candleOpen": "2026-12-06T10:00:00.000Z",
   "madeAt": "2026-12-06T10:16:18.208675Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "stopped",
+  "exit": 80.27035714285715,
+  "closedAt": "2026-12-06T11:00:00.000Z"
  },
  {
   "symbol": "NEARUSDT",
@@ -33,7 +233,9 @@
   "candleOpen": "2026-12-06T10:00:00.000Z",
   "madeAt": "2026-12-06T10:16:18.208675Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "stopped",
+  "exit": 2.925357142857143,
+  "closedAt": "2026-12-06T11:00:00.000Z"
  },
  {
   "symbol": "DOTUSDT",
@@ -51,7 +253,9 @@
   "candleOpen": "2026-12-06T10:00:00.000Z",
   "madeAt": "2026-12-06T10:16:18.208675Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "stopped",
+  "exit": 0.5209285714285714,
+  "closedAt": "2026-12-06T11:00:00.000Z"
  },
  {
   "symbol": "AVAXUSDT",
@@ -69,7 +273,9 @@
   "candleOpen": "2026-12-06T10:00:00.000Z",
   "madeAt": "2026-12-06T10:16:18.208675Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "stopped",
+  "exit": 5.56075,
+  "closedAt": "2026-12-06T13:00:00.000Z"
  },
  {
   "symbol": "LINKUSDT",
@@ -87,7 +293,9 @@
   "candleOpen": "2026-12-06T10:00:00.000Z",
   "madeAt": "2026-12-06T10:16:18.208675Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "stopped",
+  "exit": 7.544964285714285,
+  "closedAt": "2026-12-06T13:00:00.000Z"
  },
  {
   "symbol": "ADAUSDT",
@@ -105,7 +313,9 @@
   "candleOpen": "2026-12-06T10:00:00.000Z",
   "madeAt": "2026-12-06T10:16:18.208675Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "stopped",
+  "exit": 0.12534642857142858,
+  "closedAt": "2026-12-06T13:00:00.000Z"
  },
  {
   "symbol": "DOGEUSDT",
@@ -123,7 +333,9 @@
   "candleOpen": "2026-12-06T10:00:00.000Z",
   "madeAt": "2026-12-06T10:16:18.208675Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "stopped",
+  "exit": 0.0470125,
+  "closedAt": "2026-12-06T12:00:00.000Z"
  },
  {
   "symbol": "XRPUSDT",
@@ -141,7 +353,9 @@
   "candleOpen": "2026-12-06T10:00:00.000Z",
   "madeAt": "2026-12-06T10:16:18.208675Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "stopped",
+  "exit": 0.7691285714285714,
+  "closedAt": "2026-12-06T13:00:00.000Z"
  },
  {
   "symbol": "SOLUSDT",
@@ -159,7 +373,9 @@
   "candleOpen": "2026-12-06T10:00:00.000Z",
   "madeAt": "2026-12-06T10:16:18.208675Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "stopped",
+  "exit": 60.28035714285714,
+  "closedAt": "2026-12-06T12:00:00.000Z"
  },
  {
   "symbol": "BNBUSDT",
@@ -177,7 +393,9 @@
   "candleOpen": "2026-12-06T10:00:00.000Z",
   "madeAt": "2026-12-06T10:16:18.208675Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "stopped",
+  "exit": 446.9221428571429,
+  "closedAt": "2026-12-06T13:00:00.000Z"
  },
  {
   "symbol": "ETHUSDT",
@@ -195,7 +413,9 @@
   "candleOpen": "2026-12-06T10:00:00.000Z",
   "madeAt": "2026-12-06T10:16:18.208675Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "stopped",
+  "exit": 1424.4696428571428,
+  "closedAt": "2026-12-06T13:00:00.000Z"
  },
  {
   "symbol": "BTCUSDT",
@@ -213,7 +433,9 @@
   "candleOpen": "2026-12-06T10:00:00.000Z",
   "madeAt": "2026-12-06T10:16:18.208675Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "stopped",
+  "exit": 45335.59857142857,
+  "closedAt": "2026-12-06T12:00:00.000Z"
  },
  {
   "symbol": "NEARUSDT",
@@ -251,7 +473,9 @@
   "candleOpen": "2026-12-05T19:00:00.000Z",
   "madeAt": "2026-12-05T19:14:01.301988Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "stopped",
+  "exit": 0.12146428571428572,
+  "closedAt": "2026-12-06T17:00:00.000Z"
  },
  {
   "symbol": "BCHUSDT",
@@ -269,7 +493,9 @@
   "candleOpen": "2026-12-05T19:00:00.000Z",
   "madeAt": "2026-12-05T19:14:01.301988Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "target",
+  "exit": 175.8108,
+  "closedAt": "2026-12-06T13:00:00.000Z"
  },
  {
   "symbol": "LTCUSDT",
@@ -305,7 +531,9 @@
   "candleOpen": "2026-12-05T19:00:00.000Z",
   "madeAt": "2026-12-05T19:14:01.301988Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "target",
+  "exit": 0.26149999999999995,
+  "closedAt": "2026-12-06T13:00:00.000Z"
  },
  {
   "symbol": "HBARUSDT",
