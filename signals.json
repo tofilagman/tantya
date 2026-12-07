@@ -33,7 +33,9 @@
   "candleOpen": "2026-12-06T19:00:00.000Z",
   "madeAt": "2026-12-06T19:14:54.695495Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "stopped",
+  "exit": 86.78357142857143,
+  "closedAt": "2026-12-07T03:00:00.000Z"
  },
  {
   "symbol": "SUIUSDT",
@@ -71,7 +73,9 @@
   "candleOpen": "2026-12-06T19:00:00.000Z",
   "madeAt": "2026-12-06T19:14:54.695495Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "stopped",
+  "exit": 0.12298571428571428,
+  "closedAt": "2026-12-07T11:00:00.000Z"
  },
  {
   "symbol": "LINKUSDT",
@@ -89,7 +93,9 @@
   "candleOpen": "2026-12-06T19:00:00.000Z",
   "madeAt": "2026-12-06T19:14:54.695495Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "stopped",
+  "exit": 7.7552142857142865,
+  "closedAt": "2026-12-07T10:00:00.000Z"
  },
  {
   "symbol": "ADAUSDT",
@@ -127,7 +133,9 @@
   "candleOpen": "2026-12-06T19:00:00.000Z",
   "madeAt": "2026-12-06T19:14:54.695495Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "stopped",
+  "exit": 0.05039071428571428,
+  "closedAt": "2026-12-07T07:00:00.000Z"
  },
  {
   "symbol": "XRPUSDT",
@@ -145,7 +153,9 @@
   "candleOpen": "2026-12-06T19:00:00.000Z",
   "madeAt": "2026-12-06T19:14:54.695495Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "stopped",
+  "exit": 0.7922821428571429,
+  "closedAt": "2026-12-07T07:00:00.000Z"
  },
  {
   "symbol": "SOLUSDT",
@@ -181,7 +191,9 @@
   "candleOpen": "2026-12-06T19:00:00.000Z",
   "madeAt": "2026-12-06T19:14:54.695495Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "stopped",
+  "exit": 1476.2210714285713,
+  "closedAt": "2026-12-07T04:00:00.000Z"
  },
  {
   "symbol": "BTCUSDT",
@@ -199,7 +211,9 @@
   "candleOpen": "2026-12-06T19:00:00.000Z",
   "madeAt": "2026-12-06T19:14:54.695495Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "stopped",
+  "exit": 47730.04464285714,
+  "closedAt": "2026-12-07T06:00:00.000Z"
  },
  {
   "symbol": "AAVEUSDT",
