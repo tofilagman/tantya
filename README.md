@@ -4,15 +4,15 @@ Every setup the Tantya Elliott Wave engine produces on 20 Binance pairs (1h, 4h)
 
 Rules: enter at the price when the signal is published; stop beyond the invalidation level (+½ ATR); take profit at TP1; a candle touching both counts as the stop; closed at market after 50 candles. Net R deducts 0.1% taker fees on entry and exit. Not financial advice — an out-of-sample test before launch found **no edge** after fees.
 
-Updated 2026-12-07T11:26 UTC · since 2026-10-12
+Updated 2026-12-08T01:53 UTC · since 2026-10-12
 
 | | Closed | Open | Hit rate | Avg R | Avg net R | Total net R | Max DD (R) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| **All** | 601 | 3 | 26% | -0.19 | -0.33 | -198.7 | 215.8 |
-| 1h | 497 | 3 | 28% | -0.12 | -0.28 | -137.9 | 160.1 |
+| **All** | 602 | 2 | 26% | -0.18 | -0.33 | -196.4 | 215.8 |
+| 1h | 498 | 2 | 28% | -0.12 | -0.27 | -135.6 | 160.1 |
 | 4h | 104 | 0 | 18% | -0.51 | -0.58 | -60.8 | 62.0 |
 | Evidence strong | 74 | 0 | 19% | -0.34 | -0.55 | -40.5 | 49.8 |
-| Evidence mixed | 203 | 2 | 31% | -0.13 | -0.27 | -55.6 | 63.6 |
+| Evidence mixed | 204 | 1 | 31% | -0.11 | -0.26 | -53.3 | 63.6 |
 | Evidence weak | 324 | 1 | 23% | -0.19 | -0.32 | -102.6 | 103.6 |
 
 ## Latest signals
@@ -45,7 +45,7 @@ Updated 2026-12-07T11:26 UTC · since 2026-10-12
 | 2026-12-05T19:14 | NEARUSDT | 1h | short | 2.746 | 2.86625 | 2.61866 | 1 | mixed | stopped | -1.05 |
 | 2026-12-05T19:14 | XLMUSDT | 1h | short | 0.1088 | 0.121464 | 0.0861000 | 3 | weak | stopped | -1.02 |
 | 2026-12-05T19:14 | BCHUSDT | 1h | long | 153.9 | 146.721 | 175.811 | A | mixed | target | +3.01 |
-| 2026-12-05T19:14 | LTCUSDT | 1h | long | 31.86 | 30.6321 | 36.6881 | A | mixed | open | — |
+| 2026-12-05T19:14 | LTCUSDT | 1h | long | 31.86 | 30.6321 | 36.6881 | A | mixed | expired | +2.30 |
 | 2026-12-05T19:14 | TRXUSDT | 1h | long | 0.2564 | 0.252896 | 0.261500 | C | mixed | target | +1.31 |
 | 2026-12-03T18:07 | HBARUSDT | 1h | long | 0.05012 | 0.0458368 | 0.0565700 | C | mixed | stopped | -1.02 |
 | 2026-12-03T18:07 | AAVEUSDT | 1h | short | 90.58 | 99.7489 | 79.6800 | 3 | mixed | target | +1.17 |
