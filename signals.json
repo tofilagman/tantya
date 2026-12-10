@@ -33,7 +33,9 @@
   "candleOpen": "2026-12-09T11:00:00.000Z",
   "madeAt": "2026-12-09T11:16:05.740053Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "stopped",
+  "exit": 0.6066964285714286,
+  "closedAt": "2026-12-09T15:00:00.000Z"
  },
  {
   "symbol": "DOTUSDT",
@@ -51,7 +53,9 @@
   "candleOpen": "2026-12-09T11:00:00.000Z",
   "madeAt": "2026-12-09T11:16:05.740053Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "target",
+  "exit": 0.53,
+  "closedAt": "2026-12-09T13:00:00.000Z"
  },
  {
   "symbol": "SOLUSDT",
@@ -143,7 +147,9 @@
   "candleOpen": "2026-12-09T00:00:00.000Z",
   "madeAt": "2026-12-09T00:06:15.986501Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "stopped",
+  "exit": 0.6127678571428571,
+  "closedAt": "2026-12-09T16:00:00.000Z"
  },
  {
   "symbol": "NEARUSDT",
@@ -323,7 +329,9 @@
   "candleOpen": "2026-12-09T00:00:00.000Z",
   "madeAt": "2026-12-09T00:06:15.986501Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "stopped",
+  "exit": 49397.372142857144,
+  "closedAt": "2026-12-09T16:00:00.000Z"
  },
  {
   "symbol": "AAVEUSDT",
@@ -453,7 +461,9 @@
   "candleOpen": "2026-12-08T13:00:00.000Z",
   "madeAt": "2026-12-08T13:07:17.199868Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "stopped",
+  "exit": 0.05103928571428572,
+  "closedAt": "2026-12-09T16:00:00.000Z"
  },
  {
   "symbol": "XRPUSDT",
