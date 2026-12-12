@@ -4,15 +4,15 @@ Every setup the Tantya Elliott Wave engine produces on 20 Binance pairs (1h, 4h)
 
 Rules: enter at the price when the signal is published; stop beyond the invalidation level (+½ ATR); take profit at TP1; a candle touching both counts as the stop; closed at market after 50 candles. Net R deducts 0.1% taker fees on entry and exit. Not financial advice — an out-of-sample test before launch found **no edge** after fees.
 
-Updated 2026-12-12T03:17 UTC · since 2026-10-12
+Updated 2026-12-12T19:32 UTC · since 2026-10-12
 
 | | Closed | Open | Hit rate | Avg R | Avg net R | Total net R | Max DD (R) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| **All** | 633 | 18 | 25% | -0.18 | -0.32 | -202.6 | 215.8 |
-| 1h | 527 | 9 | 28% | -0.11 | -0.27 | -139.7 | 160.1 |
+| **All** | 634 | 17 | 25% | -0.18 | -0.32 | -203.8 | 215.8 |
+| 1h | 528 | 8 | 27% | -0.11 | -0.27 | -140.9 | 160.1 |
 | 4h | 106 | 9 | 17% | -0.52 | -0.59 | -62.9 | 62.9 |
 | Evidence strong | 76 | 1 | 19% | -0.32 | -0.52 | -39.2 | 49.8 |
-| Evidence mixed | 224 | 7 | 30% | -0.13 | -0.27 | -60.8 | 64.3 |
+| Evidence mixed | 225 | 6 | 30% | -0.13 | -0.28 | -62.0 | 64.3 |
 | Evidence weak | 333 | 10 | 23% | -0.19 | -0.31 | -102.6 | 104.0 |
 
 ## Latest signals
@@ -23,7 +23,7 @@ Updated 2026-12-12T03:17 UTC · since 2026-10-12
 | 2026-12-12T03:17 | DOTUSDT | 1h | short | 0.543 | 0.562036 | 0.509000 | B | mixed | open | — |
 | 2026-12-12T03:17 | SOLUSDT | 1h | long | 57.46 | 55.6354 | 59.6150 | B | mixed | open | — |
 | 2026-12-12T03:17 | BNBUSDT | 1h | short | 446.94 | 468.876 | 415.870 | 3 | weak | open | — |
-| 2026-12-12T03:17 | BTCUSDT | 1h | short | 47428.42 | 47887.1 | 46648.0 | B | mixed | open | — |
+| 2026-12-12T03:17 | BTCUSDT | 1h | short | 47428.42 | 47887.1 | 46648.0 | B | mixed | stopped | -1.21 |
 | 2026-12-11T09:09 | HBARUSDT | 1h | long | 0.04629 | 0.0458896 | 0.0475643 | 4 | mixed | stopped | -1.23 |
 | 2026-12-11T09:09 | AAVEUSDT | 1h | long | 88.26 | 86.2921 | 90.2634 | A | mixed | target | +0.93 |
 | 2026-12-11T09:09 | SUIUSDT | 1h | long | 0.5681 | 0.560832 | 0.595247 | 1 | mixed | open | — |
