@@ -4,16 +4,16 @@ Every setup the Tantya Elliott Wave engine produces on 20 Binance pairs (1h, 4h)
 
 Rules: enter at the price when the signal is published; stop beyond the invalidation level (+½ ATR); take profit at TP1; a candle touching both counts as the stop; closed at market after 50 candles. Net R deducts 0.1% taker fees on entry and exit. Not financial advice — an out-of-sample test before launch found **no edge** after fees.
 
-Updated 2026-12-12T19:32 UTC · since 2026-10-12
+Updated 2026-12-13T08:31 UTC · since 2026-10-12
 
 | | Closed | Open | Hit rate | Avg R | Avg net R | Total net R | Max DD (R) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| **All** | 634 | 17 | 25% | -0.18 | -0.32 | -203.8 | 215.8 |
-| 1h | 528 | 8 | 27% | -0.11 | -0.27 | -140.9 | 160.1 |
+| **All** | 635 | 16 | 26% | -0.18 | -0.32 | -200.6 | 215.8 |
+| 1h | 529 | 7 | 28% | -0.11 | -0.26 | -137.7 | 160.1 |
 | 4h | 106 | 9 | 17% | -0.52 | -0.59 | -62.9 | 62.9 |
 | Evidence strong | 76 | 1 | 19% | -0.32 | -0.52 | -39.2 | 49.8 |
 | Evidence mixed | 225 | 6 | 30% | -0.13 | -0.28 | -62.0 | 64.3 |
-| Evidence weak | 333 | 10 | 23% | -0.19 | -0.31 | -102.6 | 104.0 |
+| Evidence weak | 334 | 9 | 24% | -0.17 | -0.30 | -99.4 | 104.0 |
 
 ## Latest signals
 
@@ -27,7 +27,7 @@ Updated 2026-12-12T19:32 UTC · since 2026-10-12
 | 2026-12-11T09:09 | HBARUSDT | 1h | long | 0.04629 | 0.0458896 | 0.0475643 | 4 | mixed | stopped | -1.23 |
 | 2026-12-11T09:09 | AAVEUSDT | 1h | long | 88.26 | 86.2921 | 90.2634 | A | mixed | target | +0.93 |
 | 2026-12-11T09:09 | SUIUSDT | 1h | long | 0.5681 | 0.560832 | 0.595247 | 1 | mixed | open | — |
-| 2026-12-11T09:09 | UNIUSDT | 1h | long | 3.699 | 3.62621 | 3.94046 | 1 | weak | open | — |
+| 2026-12-11T09:09 | UNIUSDT | 1h | long | 3.699 | 3.62621 | 3.94046 | 1 | weak | target | +3.21 |
 | 2026-12-11T09:09 | NEARUSDT | 1h | long | 2.579 | 2.53207 | 2.66002 | A | mixed | stopped | -1.11 |
 | 2026-12-11T09:09 | BCHUSDT | 1h | long | 179.6 | 148.425 | 223.000 | C | weak | open | — |
 | 2026-12-11T09:09 | LTCUSDT | 1h | short | 36.3 | 37.4107 | 34.1250 | B | mixed | stopped | -1.07 |
