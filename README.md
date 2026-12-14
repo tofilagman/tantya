@@ -4,25 +4,25 @@ Every setup the Tantya Elliott Wave engine produces on 20 Binance pairs (1h, 4h)
 
 Rules: enter at the price when the signal is published; stop beyond the invalidation level (+½ ATR); take profit at TP1; a candle touching both counts as the stop; closed at market after 50 candles. Net R deducts 0.1% taker fees on entry and exit. Not financial advice — an out-of-sample test before launch found **no edge** after fees.
 
-Updated 2026-12-14T00:47 UTC · since 2026-10-12
+Updated 2026-12-14T15:33 UTC · since 2026-10-12
 
 | | Closed | Open | Hit rate | Avg R | Avg net R | Total net R | Max DD (R) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| **All** | 640 | 11 | 25% | -0.17 | -0.31 | -200.1 | 215.8 |
-| 1h | 533 | 3 | 28% | -0.10 | -0.26 | -136.2 | 160.1 |
+| **All** | 643 | 8 | 25% | -0.17 | -0.31 | -200.9 | 215.8 |
+| 1h | 536 | 0 | 28% | -0.10 | -0.26 | -137.0 | 160.1 |
 | 4h | 107 | 8 | 17% | -0.53 | -0.60 | -64.0 | 64.0 |
 | Evidence strong | 76 | 1 | 19% | -0.32 | -0.52 | -39.2 | 49.8 |
-| Evidence mixed | 227 | 4 | 30% | -0.12 | -0.27 | -60.9 | 64.3 |
-| Evidence weak | 337 | 6 | 24% | -0.18 | -0.30 | -100.0 | 104.0 |
+| Evidence mixed | 229 | 2 | 30% | -0.13 | -0.27 | -61.7 | 64.6 |
+| Evidence weak | 338 | 5 | 24% | -0.17 | -0.30 | -100.0 | 104.0 |
 
 ## Latest signals
 
 | Published (UTC) | Pair | TF | Side | Entry | Stop | TP1 | Wave | Evidence | Status | Net R |
 |---|---|---|---|---:|---:|---:|---|---|---|---:|
 | 2026-12-12T03:17 | XLMUSDT | 1h | short | 0.1218 | 0.127518 | 0.114800 | C | weak | stopped | -1.04 |
-| 2026-12-12T03:17 | DOTUSDT | 1h | short | 0.543 | 0.562036 | 0.509000 | B | mixed | open | — |
-| 2026-12-12T03:17 | SOLUSDT | 1h | long | 57.46 | 55.6354 | 59.6150 | B | mixed | open | — |
-| 2026-12-12T03:17 | BNBUSDT | 1h | short | 446.94 | 468.876 | 415.870 | 3 | weak | open | — |
+| 2026-12-12T03:17 | DOTUSDT | 1h | short | 0.543 | 0.562036 | 0.509000 | B | mixed | stopped | -1.06 |
+| 2026-12-12T03:17 | SOLUSDT | 1h | long | 57.46 | 55.6354 | 59.6150 | B | mixed | expired | +0.19 |
+| 2026-12-12T03:17 | BNBUSDT | 1h | short | 446.94 | 468.876 | 415.870 | 3 | weak | expired | +0.03 |
 | 2026-12-12T03:17 | BTCUSDT | 1h | short | 47428.42 | 47887.1 | 46648.0 | B | mixed | stopped | -1.21 |
 | 2026-12-11T09:09 | HBARUSDT | 1h | long | 0.04629 | 0.0458896 | 0.0475643 | 4 | mixed | stopped | -1.23 |
 | 2026-12-11T09:09 | AAVEUSDT | 1h | long | 88.26 | 86.2921 | 90.2634 | A | mixed | target | +0.93 |

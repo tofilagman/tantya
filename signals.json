@@ -35,7 +35,9 @@
   "candleOpen": "2026-12-12T03:00:00.000Z",
   "madeAt": "2026-12-12T03:17:44.682074Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "stopped",
+  "exit": 0.5620357142857143,
+  "closedAt": "2026-12-14T01:00:00.000Z"
  },
  {
   "symbol": "SOLUSDT",
@@ -53,7 +55,9 @@
   "candleOpen": "2026-12-12T03:00:00.000Z",
   "madeAt": "2026-12-12T03:17:44.682074Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "expired",
+  "exit": 57.93,
+  "closedAt": "2026-12-14T05:00:00.000Z"
  },
  {
   "symbol": "BNBUSDT",
@@ -71,7 +75,9 @@
   "candleOpen": "2026-12-12T03:00:00.000Z",
   "madeAt": "2026-12-12T03:17:44.682074Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "expired",
+  "exit": 445.37,
+  "closedAt": "2026-12-14T05:00:00.000Z"
  },
  {
   "symbol": "BTCUSDT",
