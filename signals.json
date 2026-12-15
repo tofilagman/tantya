@@ -627,7 +627,9 @@
   "candleOpen": "2026-12-09T00:00:00.000Z",
   "madeAt": "2026-12-09T00:06:15.986501Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "stopped",
+  "exit": 6.769464285714285,
+  "closedAt": "2026-12-15T00:00:00.000Z"
  },
  {
   "symbol": "ADAUSDT",
@@ -663,7 +665,9 @@
   "candleOpen": "2026-12-09T00:00:00.000Z",
   "madeAt": "2026-12-09T00:06:15.986501Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "stopped",
+  "exit": 0.7544821428571429,
+  "closedAt": "2026-12-15T00:00:00.000Z"
  },
  {
   "symbol": "BNBUSDT",

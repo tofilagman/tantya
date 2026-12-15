@@ -4,16 +4,16 @@ Every setup the Tantya Elliott Wave engine produces on 20 Binance pairs (1h, 4h)
 
 Rules: enter at the price when the signal is published; stop beyond the invalidation level (+½ ATR); take profit at TP1; a candle touching both counts as the stop; closed at market after 50 candles. Net R deducts 0.1% taker fees on entry and exit. Not financial advice — an out-of-sample test before launch found **no edge** after fees.
 
-Updated 2026-12-14T15:33 UTC · since 2026-10-12
+Updated 2026-12-15T12:37 UTC · since 2026-10-12
 
 | | Closed | Open | Hit rate | Avg R | Avg net R | Total net R | Max DD (R) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| **All** | 643 | 8 | 25% | -0.17 | -0.31 | -200.9 | 215.8 |
+| **All** | 645 | 6 | 25% | -0.18 | -0.31 | -203.0 | 215.8 |
 | 1h | 536 | 0 | 28% | -0.10 | -0.26 | -137.0 | 160.1 |
-| 4h | 107 | 8 | 17% | -0.53 | -0.60 | -64.0 | 64.0 |
+| 4h | 109 | 6 | 17% | -0.54 | -0.61 | -66.0 | 66.0 |
 | Evidence strong | 76 | 1 | 19% | -0.32 | -0.52 | -39.2 | 49.8 |
 | Evidence mixed | 229 | 2 | 30% | -0.13 | -0.27 | -61.7 | 64.6 |
-| Evidence weak | 338 | 5 | 24% | -0.17 | -0.30 | -100.0 | 104.0 |
+| Evidence weak | 340 | 3 | 23% | -0.18 | -0.30 | -102.1 | 104.0 |
 
 ## Latest signals
 
@@ -50,9 +50,9 @@ Updated 2026-12-14T15:33 UTC · since 2026-10-12
 | 2026-12-09T00:06 | BCHUSDT | 4h | short | 187.6 | 196.393 | 171.450 | B | mixed | open | — |
 | 2026-12-09T00:06 | AVAXUSDT | 4h | long | 5.683 | 4.93404 | 6.58912 | A | strong | open | — |
 | 2026-12-09T00:06 | AVAXUSDT | 1h | long | 5.683 | 5.19332 | 6.17600 | 3 | weak | expired | -0.11 |
-| 2026-12-09T00:06 | LINKUSDT | 4h | long | 7.272 | 6.76946 | 8.16600 | C | weak | open | — |
+| 2026-12-09T00:06 | LINKUSDT | 4h | long | 7.272 | 6.76946 | 8.16600 | C | weak | stopped | -1.03 |
 | 2026-12-09T00:06 | ADAUSDT | 4h | short | 0.1276 | 0.155232 | 0.0890000 | 3 | mixed | open | — |
-| 2026-12-09T00:06 | XRPUSDT | 4h | long | 0.7899 | 0.754482 | 0.844824 | 5 | weak | open | — |
+| 2026-12-09T00:06 | XRPUSDT | 4h | long | 0.7899 | 0.754482 | 0.844824 | 5 | weak | stopped | -1.04 |
 | 2026-12-09T00:06 | BNBUSDT | 4h | long | 446.8 | 399.269 | 501.590 | 3 | weak | open | — |
 | 2026-12-09T00:06 | BTCUSDT | 4h | short | 47398.21 | 49397.4 | 44799.9 | B | mixed | stopped | -1.05 |
 | 2026-12-08T13:07 | AAVEUSDT | 1h | short | 94.08 | 94.6393 | 82.4150 | B | weak | stopped | -1.34 |
