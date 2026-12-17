@@ -475,7 +475,9 @@
   "candleOpen": "2026-12-09T00:00:00.000Z",
   "madeAt": "2026-12-09T00:06:15.986501Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "expired",
+  "exit": 0.04532,
+  "closedAt": "2026-12-17T08:00:00.000Z"
  },
  {
   "symbol": "HBARUSDT",
@@ -533,7 +535,9 @@
   "candleOpen": "2026-12-09T00:00:00.000Z",
   "madeAt": "2026-12-09T00:06:15.986501Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "expired",
+  "exit": 2.301,
+  "closedAt": "2026-12-17T08:00:00.000Z"
  },
  {
   "symbol": "XLMUSDT",
@@ -571,7 +575,9 @@
   "candleOpen": "2026-12-09T00:00:00.000Z",
   "madeAt": "2026-12-09T00:06:15.986501Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "expired",
+  "exit": 183.7,
+  "closedAt": "2026-12-17T08:00:00.000Z"
  },
  {
   "symbol": "AVAXUSDT",
@@ -589,7 +595,9 @@
   "candleOpen": "2026-12-09T00:00:00.000Z",
   "madeAt": "2026-12-09T00:06:15.986501Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "expired",
+  "exit": 5.881,
+  "closedAt": "2026-12-17T08:00:00.000Z"
  },
  {
   "symbol": "AVAXUSDT",
@@ -647,7 +655,9 @@
   "candleOpen": "2026-12-09T00:00:00.000Z",
   "madeAt": "2026-12-09T00:06:15.986501Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "expired",
+  "exit": 0.1249,
+  "closedAt": "2026-12-17T08:00:00.000Z"
  },
  {
   "symbol": "XRPUSDT",
@@ -685,7 +695,9 @@
   "candleOpen": "2026-12-09T00:00:00.000Z",
   "madeAt": "2026-12-09T00:06:15.986501Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "expired",
+  "exit": 434.9,
+  "closedAt": "2026-12-17T08:00:00.000Z"
  },
  {
   "symbol": "BTCUSDT",
