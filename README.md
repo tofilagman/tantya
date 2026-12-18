@@ -4,21 +4,31 @@ Every setup the Tantya Elliott Wave engine produces on 20 Binance pairs (1h, 4h)
 
 Rules: enter at the price when the signal is published; stop beyond the invalidation level (+½ ATR); take profit at TP1; a candle touching both counts as the stop; closed at market after 50 candles. Net R deducts 0.1% taker fees on entry and exit. Not financial advice — an out-of-sample test before launch found **no edge** after fees.
 
-Updated 2026-12-17T12:53 UTC · since 2026-10-12
+Updated 2026-12-18T02:12 UTC · since 2026-10-12
 
 | | Closed | Open | Hit rate | Avg R | Avg net R | Total net R | Max DD (R) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| **All** | 651 | 0 | 25% | -0.17 | -0.31 | -201.9 | 215.8 |
-| 1h | 536 | 0 | 28% | -0.10 | -0.26 | -137.0 | 160.1 |
+| **All** | 651 | 10 | 25% | -0.17 | -0.31 | -201.9 | 215.8 |
+| 1h | 536 | 10 | 28% | -0.10 | -0.26 | -137.0 | 160.1 |
 | 4h | 115 | 0 | 17% | -0.50 | -0.56 | -64.9 | 66.3 |
 | Evidence strong | 77 | 0 | 19% | -0.31 | -0.51 | -39.0 | 49.8 |
-| Evidence mixed | 231 | 0 | 30% | -0.12 | -0.27 | -61.3 | 64.3 |
-| Evidence weak | 343 | 0 | 23% | -0.18 | -0.30 | -101.7 | 104.0 |
+| Evidence mixed | 231 | 3 | 30% | -0.12 | -0.27 | -61.3 | 64.3 |
+| Evidence weak | 343 | 7 | 23% | -0.18 | -0.30 | -101.7 | 104.0 |
 
 ## Latest signals
 
 | Published (UTC) | Pair | TF | Side | Entry | Stop | TP1 | Wave | Evidence | Status | Net R |
 |---|---|---|---|---:|---:|---:|---|---|---|---:|
+| 2026-12-18T02:12 | SUIUSDT | 1h | long | 0.5668 | 0.508529 | 0.626400 | C | mixed | open | — |
+| 2026-12-18T02:12 | NEARUSDT | 1h | long | 2.25 | 2.10000 | 2.47700 | 3 | weak | open | — |
+| 2026-12-18T02:12 | BCHUSDT | 1h | long | 180.4 | 171.939 | 192.900 | C | weak | open | — |
+| 2026-12-18T02:12 | LTCUSDT | 1h | short | 41.09 | 43.2754 | 38.8100 | C | mixed | open | — |
+| 2026-12-18T02:12 | AVAXUSDT | 1h | short | 5.957 | 6.10929 | 5.79600 | 3 | weak | open | — |
+| 2026-12-18T02:12 | LINKUSDT | 1h | short | 7.563 | 7.72461 | 7.35600 | C | mixed | open | — |
+| 2026-12-18T02:12 | ADAUSDT | 1h | short | 0.1294 | 0.132379 | 0.125500 | C | weak | open | — |
+| 2026-12-18T02:12 | DOGEUSDT | 1h | long | 0.04608 | 0.0422693 | 0.0507900 | 3 | weak | open | — |
+| 2026-12-18T02:12 | BNBUSDT | 1h | long | 436.8 | 413.829 | 465.190 | 3 | weak | open | — |
+| 2026-12-18T02:12 | BTCUSDT | 1h | long | 45015.02 | 42210.5 | 48513.2 | 3 | weak | open | — |
 | 2026-12-12T03:17 | XLMUSDT | 1h | short | 0.1218 | 0.127518 | 0.114800 | C | weak | stopped | -1.04 |
 | 2026-12-12T03:17 | DOTUSDT | 1h | short | 0.543 | 0.562036 | 0.509000 | B | mixed | stopped | -1.06 |
 | 2026-12-12T03:17 | SOLUSDT | 1h | long | 57.46 | 55.6354 | 59.6150 | B | mixed | expired | +0.19 |
@@ -59,15 +69,5 @@ Updated 2026-12-17T12:53 UTC · since 2026-10-12
 | 2026-12-08T13:07 | XLMUSDT | 1h | short | 0.1237 | 0.127143 | 0.114458 | A | strong | expired | +1.29 |
 | 2026-12-08T13:07 | BCHUSDT | 1h | short | 186.9 | 194.871 | 171.450 | B | mixed | expired | +0.42 |
 | 2026-12-08T13:07 | LTCUSDT | 1h | short | 35.72 | 36.3786 | 34.4701 | A | mixed | target | +1.79 |
-| 2026-12-08T13:07 | DOTUSDT | 1h | short | 0.537 | 0.550214 | 0.513766 | A | mixed | target | +1.68 |
-| 2026-12-08T13:07 | LINKUSDT | 1h | long | 7.505 | 6.87546 | 8.19000 | 3 | weak | expired | -0.30 |
-| 2026-12-08T13:07 | DOGEUSDT | 1h | short | 0.04903 | 0.0510393 | 0.0461850 | B | mixed | stopped | -1.05 |
-| 2026-12-08T13:07 | XRPUSDT | 1h | long | 0.8003 | 0.760493 | 0.844824 | 5 | strong | expired | +0.00 |
-| 2026-12-08T13:07 | BNBUSDT | 1h | long | 446.44 | 442.295 | 456.490 | B | mixed | stopped | -1.21 |
-| 2026-12-08T13:07 | ETHUSDT | 1h | long | 1446.95 | 1235.75 | 1698.95 | C | mixed | expired | +0.06 |
-| 2026-12-08T13:07 | BTCUSDT | 1h | short | 47471.13 | 49022.7 | 44799.9 | B | mixed | stopped | -1.06 |
-| 2026-12-06T19:14 | HBARUSDT | 1h | long | 0.05068 | 0.0413396 | 0.0618000 | 3 | mixed | expired | -0.24 |
-| 2026-12-06T19:14 | AAVEUSDT | 1h | short | 83.61 | 86.7836 | 78.4350 | B | mixed | stopped | -1.05 |
-| 2026-12-06T19:14 | SUIUSDT | 1h | long | 0.5875 | 0.582836 | 0.595500 | B | mixed | target | +1.46 |
 
 All signals: [signals.json](signals.json) · totals: [summary.json](summary.json)

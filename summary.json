@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T12:53:46.069034Z",
+ "updated": "2026-12-18T02:12:16.735840Z",
  "since": "2026-10-12T22:07:35.919129Z",
  "pairs": [
   "BTCUSDT",
@@ -30,7 +30,7 @@
  "takerFee": 0.001,
  "all": {
   "closed": 651,
-  "open": 0,
+  "open": 10,
   "wins": 132,
   "losses": 389,
   "expired": 130,
@@ -44,7 +44,7 @@
  "byFrame": {
   "h1": {
    "closed": 536,
-   "open": 0,
+   "open": 10,
    "wins": 114,
    "losses": 300,
    "expired": 122,
@@ -85,7 +85,7 @@
   },
   "mixed": {
    "closed": 231,
-   "open": 0,
+   "open": 3,
    "wins": 60,
    "losses": 142,
    "expired": 29,
@@ -98,7 +98,7 @@
   },
   "weak": {
    "closed": 343,
-   "open": 0,
+   "open": 7,
    "wins": 59,
    "losses": 193,
    "expired": 91,
