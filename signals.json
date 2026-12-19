@@ -1,5 +1,113 @@
 [
  {
+  "symbol": "UNIUSDT",
+  "frame": "h1",
+  "side": "short",
+  "entry": 4.467,
+  "stop": 4.536499999999999,
+  "tp1": 4.376728,
+  "tp2": 4.296136,
+  "count": "Impulse ↑ · wave 4 in progress",
+  "wave": "4",
+  "score": 0.5703,
+  "evidence": 0.6,
+  "adx": 54.11,
+  "candleOpen": "2026-12-19T13:00:00.000Z",
+  "madeAt": "2026-12-19T13:09:47.146195Z",
+  "engine": "5288a7a",
+  "status": "open"
+ },
+ {
+  "symbol": "XLMUSDT",
+  "frame": "h1",
+  "side": "long",
+  "entry": 0.1202,
+  "stop": 0.11357142857142857,
+  "tp1": 0.1275,
+  "tp2": 0.132444,
+  "count": "Correction ↑ · wave C in progress",
+  "wave": "C",
+  "score": 0.3179,
+  "evidence": 0.5,
+  "adx": 23.33,
+  "candleOpen": "2026-12-19T13:00:00.000Z",
+  "madeAt": "2026-12-19T13:09:47.146195Z",
+  "engine": "5288a7a",
+  "status": "open"
+ },
+ {
+  "symbol": "BCHUSDT",
+  "frame": "h1",
+  "side": "short",
+  "entry": 185.0,
+  "stop": 189.7107142857143,
+  "tp1": 178.1704,
+  "tp2": 171.6,
+  "count": "Correction ↑ · ABC complete",
+  "wave": "1",
+  "score": 0.4258,
+  "evidence": 0.2,
+  "adx": 36.11,
+  "candleOpen": "2026-12-19T13:00:00.000Z",
+  "madeAt": "2026-12-19T13:09:47.146195Z",
+  "engine": "5288a7a",
+  "status": "open"
+ },
+ {
+  "symbol": "LTCUSDT",
+  "frame": "h1",
+  "side": "short",
+  "entry": 43.18,
+  "stop": 44.11678571428571,
+  "tp1": 41.28058,
+  "tp2": 39.68,
+  "count": "Correction ↑ · ABC complete",
+  "wave": "1",
+  "score": 0.6688,
+  "evidence": 0.2,
+  "adx": 47.04,
+  "candleOpen": "2026-12-19T13:00:00.000Z",
+  "madeAt": "2026-12-19T13:09:47.146195Z",
+  "engine": "5288a7a",
+  "status": "open"
+ },
+ {
+  "symbol": "DOTUSDT",
+  "frame": "h1",
+  "side": "long",
+  "entry": 0.594,
+  "stop": 0.579,
+  "tp1": 0.61,
+  "tp2": 0.621742,
+  "count": "Impulse ↑ · wave 3 in progress",
+  "wave": "3",
+  "score": 0.4622,
+  "evidence": 0.5,
+  "adx": 33.6,
+  "candleOpen": "2026-12-19T13:00:00.000Z",
+  "madeAt": "2026-12-19T13:09:47.146195Z",
+  "engine": "5288a7a",
+  "status": "open"
+ },
+ {
+  "symbol": "TRXUSDT",
+  "frame": "h1",
+  "side": "short",
+  "entry": 0.2833,
+  "stop": 0.28388214285714286,
+  "tp1": 0.27580720000000003,
+  "tp2": 0.2709928,
+  "count": "Impulse ↑ · wave A in progress",
+  "wave": "A",
+  "score": 0.8977,
+  "evidence": 1.0,
+  "adx": 34.9,
+  "candleOpen": "2026-12-19T13:00:00.000Z",
+  "madeAt": "2026-12-19T13:09:47.146195Z",
+  "engine": "5288a7a",
+  "status": "open"
+ },
+ {
   "symbol": "AAVEUSDT",
   "frame": "h1",
   "side": "long",
@@ -33,7 +141,9 @@
   "candleOpen": "2026-12-19T06:00:00.000Z",
   "madeAt": "2026-12-19T06:08:20.461919Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "stopped",
+  "exit": 188.78571428571428,
+  "closedAt": "2026-12-19T09:00:00.000Z"
  },
  {
   "symbol": "LINKUSDT",
@@ -69,7 +179,9 @@
   "candleOpen": "2026-12-19T06:00:00.000Z",
   "madeAt": "2026-12-19T06:08:20.461919Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "target",
+  "exit": 0.1345076,
+  "closedAt": "2026-12-19T13:00:00.000Z"
  },
  {
   "symbol": "SOLUSDT",
@@ -145,7 +257,9 @@
   "candleOpen": "2026-12-18T21:00:00.000Z",
   "madeAt": "2026-12-18T21:06:45.706791Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "stopped",
+  "exit": 0.28254285714285715,
+  "closedAt": "2026-12-19T07:00:00.000Z"
  },
  {
   "symbol": "HBARUSDT",
@@ -619,7 +733,9 @@
   "candleOpen": "2026-12-18T02:00:00.000Z",
   "madeAt": "2026-12-18T02:12:16.735840Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "stopped",
+  "exit": 43.275357142857146,
+  "closedAt": "2026-12-19T07:00:00.000Z"
  },
  {
   "symbol": "AVAXUSDT",
