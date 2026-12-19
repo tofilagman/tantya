@@ -3,6 +3,96 @@
   "symbol": "AAVEUSDT",
   "frame": "h1",
   "side": "long",
+  "entry": 96.26,
+  "stop": 95.35285714285715,
+  "tp1": 98.02000000000001,
+  "tp2": 98.4684,
+  "count": "Impulse ↑ · wave B in progress",
+  "wave": "B",
+  "score": 0.6769,
+  "evidence": 0.75,
+  "adx": 32.43,
+  "candleOpen": "2026-12-19T06:00:00.000Z",
+  "madeAt": "2026-12-19T06:08:20.461919Z",
+  "engine": "5288a7a",
+  "status": "open"
+ },
+ {
+  "symbol": "BCHUSDT",
+  "frame": "h1",
+  "side": "short",
+  "entry": 186.5,
+  "stop": 188.78571428571428,
+  "tp1": 177.7502,
+  "tp2": 171.6,
+  "count": "Correction ↑ · ABC complete",
+  "wave": "1",
+  "score": 0.4886,
+  "evidence": 0.25,
+  "adx": 30.67,
+  "candleOpen": "2026-12-19T06:00:00.000Z",
+  "madeAt": "2026-12-19T06:08:20.461919Z",
+  "engine": "5288a7a",
+  "status": "open"
+ },
+ {
+  "symbol": "LINKUSDT",
+  "frame": "h1",
+  "side": "short",
+  "entry": 8.003,
+  "stop": 8.143107142857142,
+  "tp1": 7.831677999999999,
+  "tp2": 7.673322,
+  "count": "Impulse ↑ · wave A in progress",
+  "wave": "A",
+  "score": 0.7925,
+  "evidence": 0.6,
+  "adx": 31.17,
+  "candleOpen": "2026-12-19T06:00:00.000Z",
+  "madeAt": "2026-12-19T06:08:20.461919Z",
+  "engine": "5288a7a",
+  "status": "open"
+ },
+ {
+  "symbol": "ADAUSDT",
+  "frame": "h1",
+  "side": "short",
+  "entry": 0.1357,
+  "stop": 0.13671071428571427,
+  "tp1": 0.1345076,
+  "tp2": 0.1336462,
+  "count": "Impulse ↑ · wave 4 in progress",
+  "wave": "4",
+  "score": 0.5752,
+  "evidence": 0.25,
+  "adx": 38.25,
+  "candleOpen": "2026-12-19T06:00:00.000Z",
+  "madeAt": "2026-12-19T06:08:20.461919Z",
+  "engine": "5288a7a",
+  "status": "open"
+ },
+ {
+  "symbol": "SOLUSDT",
+  "frame": "h1",
+  "side": "short",
+  "entry": 60.19,
+  "stop": 60.84142857142857,
+  "tp1": 59.045359999999995,
+  "tp2": 58.207319999999996,
+  "count": "Impulse ↑ · wave 4 in progress",
+  "wave": "4",
+  "score": 0.6429,
+  "evidence": 0.25,
+  "adx": 38.88,
+  "candleOpen": "2026-12-19T06:00:00.000Z",
+  "madeAt": "2026-12-19T06:08:20.461919Z",
+  "engine": "5288a7a",
+  "status": "open"
+ },
+ {
+  "symbol": "AAVEUSDT",
+  "frame": "h1",
+  "side": "long",
   "entry": 94.37,
   "stop": 93.60071428571429,
   "tp1": 96.4485,
@@ -73,7 +163,9 @@
   "candleOpen": "2026-12-18T16:00:00.000Z",
   "madeAt": "2026-12-18T16:12:07.858678Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "stopped",
+  "exit": 0.04879464285714286,
+  "closedAt": "2026-12-19T04:00:00.000Z"
  },
  {
   "symbol": "HBARUSDT",
@@ -185,7 +277,9 @@
   "candleOpen": "2026-12-18T16:00:00.000Z",
   "madeAt": "2026-12-18T16:12:07.858678Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "stopped",
+  "exit": 181.7642857142857,
+  "closedAt": "2026-12-19T02:00:00.000Z"
  },
  {
   "symbol": "DOTUSDT",
@@ -241,7 +335,9 @@
   "candleOpen": "2026-12-18T16:00:00.000Z",
   "madeAt": "2026-12-18T16:12:07.858678Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "stopped",
+  "exit": 6.140964285714286,
+  "closedAt": "2026-12-19T04:00:00.000Z"
  },
  {
   "symbol": "LINKUSDT",
@@ -297,7 +393,9 @@
   "candleOpen": "2026-12-18T16:00:00.000Z",
   "madeAt": "2026-12-18T16:12:07.858678Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "stopped",
+  "exit": 0.1330714285714286,
+  "closedAt": "2026-12-19T04:00:00.000Z"
  },
  {
   "symbol": "ADAUSDT",
@@ -389,7 +487,9 @@
   "candleOpen": "2026-12-18T16:00:00.000Z",
   "madeAt": "2026-12-18T16:12:07.858678Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "stopped",
+  "exit": 58.941785714285714,
+  "closedAt": "2026-12-19T01:00:00.000Z"
  },
  {
   "symbol": "BNBUSDT",
@@ -537,7 +637,9 @@
   "candleOpen": "2026-12-18T02:00:00.000Z",
   "madeAt": "2026-12-18T02:12:16.735840Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "stopped",
+  "exit": 6.109285714285715,
+  "closedAt": "2026-12-19T01:00:00.000Z"
  },
  {
   "symbol": "LINKUSDT",
