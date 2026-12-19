@@ -4,15 +4,15 @@ Every setup the Tantya Elliott Wave engine produces on 20 Binance pairs (1h, 4h)
 
 Rules: enter at the price when the signal is published; stop beyond the invalidation level (+½ ATR); take profit at TP1; a candle touching both counts as the stop; closed at market after 50 candles. Net R deducts 0.1% taker fees on entry and exit. Not financial advice — an out-of-sample test before launch found **no edge** after fees.
 
-Updated 2026-12-19T13:09 UTC · since 2026-10-12
+Updated 2026-12-19T18:20 UTC · since 2026-10-12
 
 | | Closed | Open | Hit rate | Avg R | Avg net R | Total net R | Max DD (R) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| **All** | 672 | 24 | 25% | -0.19 | -0.32 | -217.5 | 218.4 |
-| 1h | 553 | 16 | 27% | -0.12 | -0.27 | -148.4 | 160.1 |
+| **All** | 674 | 22 | 25% | -0.19 | -0.32 | -217.6 | 218.7 |
+| 1h | 555 | 14 | 27% | -0.11 | -0.27 | -148.5 | 160.1 |
 | 4h | 119 | 8 | 16% | -0.52 | -0.58 | -69.1 | 69.1 |
-| Evidence strong | 78 | 2 | 19% | -0.32 | -0.51 | -40.0 | 49.8 |
-| Evidence mixed | 237 | 6 | 29% | -0.13 | -0.27 | -64.1 | 64.3 |
+| Evidence strong | 79 | 1 | 19% | -0.33 | -0.52 | -41.2 | 49.8 |
+| Evidence mixed | 238 | 5 | 30% | -0.12 | -0.26 | -63.0 | 64.3 |
 | Evidence weak | 357 | 16 | 23% | -0.20 | -0.32 | -113.4 | 114.3 |
 
 ## Latest signals
@@ -25,9 +25,9 @@ Updated 2026-12-19T13:09 UTC · since 2026-10-12
 | 2026-12-19T13:09 | LTCUSDT | 1h | short | 43.18 | 44.1168 | 41.2806 | 1 | weak | open | — |
 | 2026-12-19T13:09 | DOTUSDT | 1h | long | 0.594 | 0.579000 | 0.610000 | 3 | mixed | open | — |
 | 2026-12-19T13:09 | TRXUSDT | 1h | short | 0.2833 | 0.283882 | 0.275807 | A | strong | open | — |
-| 2026-12-19T06:08 | AAVEUSDT | 1h | long | 96.26 | 95.3529 | 98.0200 | B | strong | open | — |
+| 2026-12-19T06:08 | AAVEUSDT | 1h | long | 96.26 | 95.3529 | 98.0200 | B | strong | stopped | -1.21 |
 | 2026-12-19T06:08 | BCHUSDT | 1h | short | 186.5 | 188.786 | 177.750 | 1 | weak | stopped | -1.16 |
-| 2026-12-19T06:08 | LINKUSDT | 1h | short | 8.003 | 8.14311 | 7.83168 | A | mixed | open | — |
+| 2026-12-19T06:08 | LINKUSDT | 1h | short | 8.003 | 8.14311 | 7.83168 | A | mixed | target | +1.11 |
 | 2026-12-19T06:08 | ADAUSDT | 1h | short | 0.1357 | 0.136711 | 0.134508 | 4 | weak | target | +0.91 |
 | 2026-12-19T06:08 | SOLUSDT | 1h | short | 60.19 | 60.8414 | 59.0454 | 4 | weak | open | — |
 | 2026-12-18T21:06 | AAVEUSDT | 1h | long | 94.37 | 93.6007 | 96.4485 | 5 | mixed | target | +2.45 |
