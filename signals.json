@@ -321,7 +321,9 @@
   "candleOpen": "2026-12-19T22:00:00.000Z",
   "madeAt": "2026-12-19T22:03:08.714310Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "target",
+  "exit": 1507.32,
+  "closedAt": "2026-12-21T03:00:00.000Z"
  },
  {
   "symbol": "UNIUSDT",
@@ -359,7 +361,9 @@
   "candleOpen": "2026-12-19T13:00:00.000Z",
   "madeAt": "2026-12-19T13:09:47.146195Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "stopped",
+  "exit": 0.11357142857142857,
+  "closedAt": "2026-12-21T07:00:00.000Z"
  },
  {
   "symbol": "BCHUSDT",

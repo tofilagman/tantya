@@ -4,15 +4,15 @@ Every setup the Tantya Elliott Wave engine produces on 20 Binance pairs (1h, 4h)
 
 Rules: enter at the price when the signal is published; stop beyond the invalidation level (+½ ATR); take profit at TP1; a candle touching both counts as the stop; closed at market after 50 candles. Net R deducts 0.1% taker fees on entry and exit. Not financial advice — an out-of-sample test before launch found **no edge** after fees.
 
-Updated 2026-12-21T01:59 UTC · since 2026-10-12
+Updated 2026-12-21T08:47 UTC · since 2026-10-12
 
 | | Closed | Open | Hit rate | Avg R | Avg net R | Total net R | Max DD (R) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| **All** | 695 | 18 | 25% | -0.18 | -0.31 | -218.1 | 219.9 |
-| 1h | 575 | 11 | 28% | -0.11 | -0.26 | -148.0 | 160.1 |
+| **All** | 697 | 16 | 25% | -0.18 | -0.31 | -218.1 | 219.9 |
+| 1h | 577 | 9 | 28% | -0.11 | -0.26 | -147.9 | 160.1 |
 | 4h | 120 | 7 | 16% | -0.52 | -0.58 | -70.2 | 70.2 |
 | Evidence strong | 80 | 3 | 19% | -0.33 | -0.53 | -42.3 | 49.8 |
-| Evidence mixed | 247 | 2 | 30% | -0.11 | -0.25 | -62.8 | 64.3 |
+| Evidence mixed | 249 | 0 | 31% | -0.11 | -0.25 | -62.8 | 64.3 |
 | Evidence weak | 368 | 13 | 23% | -0.19 | -0.31 | -113.0 | 114.5 |
 
 ## Latest signals
@@ -35,9 +35,9 @@ Updated 2026-12-21T01:59 UTC · since 2026-10-12
 | 2026-12-19T22:03 | LTCUSDT | 1h | short | 43.79 | 44.5186 | 41.4372 | 1 | weak | open | — |
 | 2026-12-19T22:03 | AVAXUSDT | 1h | short | 6.133 | 6.23632 | 5.98400 | C | mixed | target | +1.32 |
 | 2026-12-19T22:03 | ADAUSDT | 1h | short | 0.1337 | 0.137029 | 0.129600 | 3 | weak | open | — |
-| 2026-12-19T22:03 | ETHUSDT | 1h | short | 1555.33 | 1596.81 | 1507.32 | C | mixed | open | — |
+| 2026-12-19T22:03 | ETHUSDT | 1h | short | 1555.33 | 1596.81 | 1507.32 | C | mixed | target | +1.08 |
 | 2026-12-19T13:09 | UNIUSDT | 1h | short | 4.467 | 4.53650 | 4.37673 | 4 | mixed | stopped | -1.13 |
-| 2026-12-19T13:09 | XLMUSDT | 1h | long | 0.1202 | 0.113571 | 0.127500 | C | mixed | open | — |
+| 2026-12-19T13:09 | XLMUSDT | 1h | long | 0.1202 | 0.113571 | 0.127500 | C | mixed | stopped | -1.04 |
 | 2026-12-19T13:09 | BCHUSDT | 1h | short | 185.0 | 189.711 | 178.170 | 1 | weak | open | — |
 | 2026-12-19T13:09 | LTCUSDT | 1h | short | 43.18 | 44.1168 | 41.2806 | 1 | weak | stopped | -1.09 |
 | 2026-12-19T13:09 | DOTUSDT | 1h | long | 0.594 | 0.579000 | 0.610000 | 3 | mixed | stopped | -1.08 |
