@@ -55,7 +55,9 @@
   "candleOpen": "2026-12-20T22:00:00.000Z",
   "madeAt": "2026-12-20T22:19:11.951276Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "target",
+  "exit": 442.50000000000006,
+  "closedAt": "2026-12-21T09:00:00.000Z"
  },
  {
   "symbol": "HBARUSDT",
@@ -151,7 +153,9 @@
   "candleOpen": "2026-12-20T13:00:00.000Z",
   "madeAt": "2026-12-20T13:13:53.721891Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "target",
+  "exit": 7.656000000000001,
+  "closedAt": "2026-12-21T15:00:00.000Z"
  },
  {
   "symbol": "BTCUSDT",
@@ -229,7 +233,9 @@
   "candleOpen": "2026-12-20T06:00:00.000Z",
   "madeAt": "2026-12-20T06:12:49.753095Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "stopped",
+  "exit": 0.04780821428571429,
+  "closedAt": "2026-12-21T09:00:00.000Z"
  },
  {
   "symbol": "AAVEUSDT",
@@ -265,7 +271,9 @@
   "candleOpen": "2026-12-19T22:00:00.000Z",
   "madeAt": "2026-12-19T22:03:08.714310Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "target",
+  "exit": 41.4372,
+  "closedAt": "2026-12-21T11:00:00.000Z"
  },
  {
   "symbol": "AVAXUSDT",
@@ -303,7 +311,9 @@
   "candleOpen": "2026-12-19T22:00:00.000Z",
   "madeAt": "2026-12-19T22:03:08.714310Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "target",
+  "exit": 0.1296,
+  "closedAt": "2026-12-21T09:00:00.000Z"
  },
  {
   "symbol": "ETHUSDT",
@@ -381,7 +391,9 @@
   "candleOpen": "2026-12-19T13:00:00.000Z",
   "madeAt": "2026-12-19T13:09:47.146195Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "target",
+  "exit": 178.1704,
+  "closedAt": "2026-12-21T09:00:00.000Z"
  },
  {
   "symbol": "LTCUSDT",
@@ -439,7 +451,9 @@
   "candleOpen": "2026-12-19T13:00:00.000Z",
   "madeAt": "2026-12-19T13:09:47.146195Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "expired",
+  "exit": 0.2803,
+  "closedAt": "2026-12-21T15:00:00.000Z"
  },
  {
   "symbol": "AAVEUSDT",
