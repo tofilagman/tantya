@@ -4,16 +4,16 @@ Every setup the Tantya Elliott Wave engine produces on 20 Binance pairs (1h, 4h)
 
 Rules: enter at the price when the signal is published; stop beyond the invalidation level (+½ ATR); take profit at TP1; a candle touching both counts as the stop; closed at market after 50 candles. Net R deducts 0.1% taker fees on entry and exit. Not financial advice — an out-of-sample test before launch found **no edge** after fees.
 
-Updated 2026-12-22T01:21 UTC · since 2026-10-12
+Updated 2026-12-22T21:54 UTC · since 2026-10-12
 
 | | Closed | Open | Hit rate | Avg R | Avg net R | Total net R | Max DD (R) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| **All** | 705 | 8 | 26% | -0.15 | -0.29 | -205.2 | 219.9 |
-| 1h | 585 | 1 | 28% | -0.08 | -0.23 | -135.0 | 160.1 |
+| **All** | 706 | 7 | 26% | -0.15 | -0.29 | -203.9 | 219.9 |
+| 1h | 586 | 0 | 28% | -0.08 | -0.23 | -133.7 | 160.1 |
 | 4h | 120 | 7 | 16% | -0.52 | -0.58 | -70.2 | 70.2 |
 | Evidence strong | 83 | 0 | 19% | -0.26 | -0.46 | -38.2 | 49.8 |
 | Evidence mixed | 249 | 0 | 31% | -0.11 | -0.25 | -62.8 | 64.3 |
-| Evidence weak | 373 | 8 | 24% | -0.16 | -0.28 | -104.2 | 114.5 |
+| Evidence weak | 374 | 7 | 24% | -0.15 | -0.28 | -102.9 | 114.5 |
 
 ## Latest signals
 
@@ -24,7 +24,7 @@ Updated 2026-12-22T01:21 UTC · since 2026-10-12
 | 2026-12-20T22:19 | BNBUSDT | 1h | short | 450.9 | 459.136 | 442.500 | C | strong | target | +0.91 |
 | 2026-12-20T18:17 | HBARUSDT | 1h | long | 0.04752 | 0.0467407 | 0.0483320 | 1 | weak | stopped | -1.12 |
 | 2026-12-20T18:17 | SOLUSDT | 1h | long | 60.05 | 58.3661 | 63.0602 | 5 | strong | stopped | -1.07 |
-| 2026-12-20T18:17 | BTCUSDT | 1h | short | 46738.59 | 47661.3 | 44405.9 | 1 | weak | open | — |
+| 2026-12-20T18:17 | BTCUSDT | 1h | short | 46738.59 | 47661.3 | 44405.9 | 1 | weak | expired | +1.30 |
 | 2026-12-20T13:13 | SUIUSDT | 1h | short | 0.6035 | 0.627043 | 0.579400 | C | mixed | target | +0.97 |
 | 2026-12-20T13:13 | LINKUSDT | 1h | short | 8.026 | 8.10925 | 7.65600 | C | weak | target | +4.26 |
 | 2026-12-20T13:13 | BTCUSDT | 1h | short | 47144.0 | 47602.1 | 46614.2 | 4 | mixed | target | +0.95 |

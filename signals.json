@@ -115,7 +115,9 @@
   "candleOpen": "2026-12-20T18:00:00.000Z",
   "madeAt": "2026-12-20T18:17:21.223061Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "expired",
+  "exit": 45443.09,
+  "closedAt": "2026-12-22T20:00:00.000Z"
  },
  {
   "symbol": "SUIUSDT",
