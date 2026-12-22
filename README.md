@@ -4,16 +4,16 @@ Every setup the Tantya Elliott Wave engine produces on 20 Binance pairs (1h, 4h)
 
 Rules: enter at the price when the signal is published; stop beyond the invalidation level (+½ ATR); take profit at TP1; a candle touching both counts as the stop; closed at market after 50 candles. Net R deducts 0.1% taker fees on entry and exit. Not financial advice — an out-of-sample test before launch found **no edge** after fees.
 
-Updated 2026-12-21T18:52 UTC · since 2026-10-12
+Updated 2026-12-22T01:21 UTC · since 2026-10-12
 
 | | Closed | Open | Hit rate | Avg R | Avg net R | Total net R | Max DD (R) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| **All** | 704 | 9 | 26% | -0.15 | -0.29 | -204.1 | 219.9 |
-| 1h | 584 | 2 | 28% | -0.08 | -0.23 | -134.0 | 160.1 |
+| **All** | 705 | 8 | 26% | -0.15 | -0.29 | -205.2 | 219.9 |
+| 1h | 585 | 1 | 28% | -0.08 | -0.23 | -135.0 | 160.1 |
 | 4h | 120 | 7 | 16% | -0.52 | -0.58 | -70.2 | 70.2 |
 | Evidence strong | 83 | 0 | 19% | -0.26 | -0.46 | -38.2 | 49.8 |
 | Evidence mixed | 249 | 0 | 31% | -0.11 | -0.25 | -62.8 | 64.3 |
-| Evidence weak | 372 | 9 | 24% | -0.16 | -0.28 | -103.1 | 114.5 |
+| Evidence weak | 373 | 8 | 24% | -0.16 | -0.28 | -104.2 | 114.5 |
 
 ## Latest signals
 
@@ -31,7 +31,7 @@ Updated 2026-12-21T18:52 UTC · since 2026-10-12
 | 2026-12-20T06:12 | NEARUSDT | 1h | short | 2.398 | 2.47818 | 2.31700 | C | mixed | target | +0.95 |
 | 2026-12-20T06:12 | AVAXUSDT | 1h | short | 6.015 | 6.06986 | 5.93156 | 5 | mixed | stopped | -1.22 |
 | 2026-12-20T06:12 | DOGEUSDT | 1h | long | 0.04966 | 0.0478082 | 0.0522796 | 5 | strong | stopped | -1.05 |
-| 2026-12-19T22:03 | AAVEUSDT | 1h | long | 95.99 | 90.5811 | 103.470 | 3 | weak | open | — |
+| 2026-12-19T22:03 | AAVEUSDT | 1h | long | 95.99 | 90.5811 | 103.470 | 3 | weak | stopped | -1.03 |
 | 2026-12-19T22:03 | LTCUSDT | 1h | short | 43.79 | 44.5186 | 41.4372 | 1 | weak | target | +3.11 |
 | 2026-12-19T22:03 | AVAXUSDT | 1h | short | 6.133 | 6.23632 | 5.98400 | C | mixed | target | +1.32 |
 | 2026-12-19T22:03 | ADAUSDT | 1h | short | 0.1337 | 0.137029 | 0.129600 | 3 | weak | target | +1.15 |

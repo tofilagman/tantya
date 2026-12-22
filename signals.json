@@ -253,7 +253,9 @@
   "candleOpen": "2026-12-19T22:00:00.000Z",
   "madeAt": "2026-12-19T22:03:08.714310Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "stopped",
+  "exit": 90.58107142857143,
+  "closedAt": "2026-12-21T21:00:00.000Z"
  },
  {
   "symbol": "LTCUSDT",
