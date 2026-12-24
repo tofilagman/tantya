@@ -1,5 +1,23 @@
 [
  {
+  "symbol": "UNIUSDT",
+  "frame": "h1",
+  "side": "short",
+  "entry": 4.392,
+  "stop": 4.5855,
+  "tp1": 4.061,
+  "tp2": 3.82616,
+  "count": "Impulse ↓ · wave 3 in progress",
+  "wave": "3",
+  "score": 0.4627,
+  "evidence": 0.0,
+  "adx": 19.76,
+  "candleOpen": "2026-12-24T03:00:00.000Z",
+  "madeAt": "2026-12-24T03:12:22.281219Z",
+  "engine": "5288a7a",
+  "status": "open"
+ },
+ {
   "symbol": "NEARUSDT",
   "frame": "h1",
   "side": "long",
