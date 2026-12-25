@@ -15,7 +15,9 @@
   "candleOpen": "2026-12-24T03:00:00.000Z",
   "madeAt": "2026-12-24T03:12:22.281219Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "stopped",
+  "exit": 4.5855,
+  "closedAt": "2026-12-25T11:00:00.000Z"
  },
  {
   "symbol": "NEARUSDT",
