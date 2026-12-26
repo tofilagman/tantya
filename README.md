@@ -4,21 +4,29 @@ Every setup the Tantya Elliott Wave engine produces on 20 Binance pairs (1h, 4h)
 
 Rules: enter at the price when the signal is published; stop beyond the invalidation level (+½ ATR); take profit at TP1; a candle touching both counts as the stop; closed at market after 50 candles. Net R deducts 0.1% taker fees on entry and exit. Not financial advice — an out-of-sample test before launch found **no edge** after fees.
 
-Updated 2026-12-25T19:46 UTC · since 2026-10-12
+Updated 2026-12-26T18:01 UTC · since 2026-10-12
 
 | | Closed | Open | Hit rate | Avg R | Avg net R | Total net R | Max DD (R) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| **All** | 728 | 6 | 26% | -0.13 | -0.27 | -195.0 | 219.9 |
-| 1h | 607 | 0 | 28% | -0.06 | -0.20 | -123.8 | 160.1 |
+| **All** | 728 | 14 | 26% | -0.13 | -0.27 | -195.0 | 219.9 |
+| 1h | 607 | 8 | 28% | -0.06 | -0.20 | -123.8 | 160.1 |
 | 4h | 121 | 6 | 16% | -0.52 | -0.59 | -71.2 | 71.2 |
 | Evidence strong | 85 | 0 | 19% | -0.24 | -0.44 | -37.5 | 49.8 |
-| Evidence mixed | 258 | 0 | 30% | -0.09 | -0.23 | -60.4 | 66.7 |
-| Evidence weak | 385 | 6 | 24% | -0.13 | -0.25 | -97.1 | 114.5 |
+| Evidence mixed | 258 | 4 | 30% | -0.09 | -0.23 | -60.4 | 66.7 |
+| Evidence weak | 385 | 10 | 24% | -0.13 | -0.25 | -97.1 | 114.5 |
 
 ## Latest signals
 
 | Published (UTC) | Pair | TF | Side | Entry | Stop | TP1 | Wave | Evidence | Status | Net R |
 |---|---|---|---|---:|---:|---:|---|---|---|---:|
+| 2026-12-26T18:01 | HBARUSDT | 1h | long | 0.04649 | 0.0460118 | 0.0476917 | 1 | weak | open | — |
+| 2026-12-26T18:01 | BCHUSDT | 1h | short | 185.5 | 189.350 | 181.300 | 3 | weak | open | — |
+| 2026-12-26T18:01 | DOTUSDT | 1h | long | 0.54 | 0.529464 | 0.564136 | 1 | weak | open | — |
+| 2026-12-26T18:01 | AVAXUSDT | 1h | long | 5.736 | 5.66529 | 5.95407 | 1 | mixed | open | — |
+| 2026-12-26T18:01 | TRXUSDT | 1h | short | 0.2862 | 0.287489 | 0.280811 | 1 | mixed | open | — |
+| 2026-12-26T18:01 | ADAUSDT | 1h | short | 0.1273 | 0.128875 | 0.124554 | 5 | mixed | open | — |
+| 2026-12-26T18:01 | XRPUSDT | 1h | long | 0.8039 | 0.795971 | 0.813500 | C | weak | open | — |
+| 2026-12-26T18:01 | SOLUSDT | 1h | short | 60.12 | 60.7639 | 59.0684 | 5 | mixed | open | — |
 | 2026-12-24T03:12 | UNIUSDT | 1h | short | 4.392 | 4.58550 | 4.06100 | 3 | weak | stopped | -1.05 |
 | 2026-12-23T17:12 | NEARUSDT | 1h | long | 2.158 | 2.01664 | 2.39400 | C | weak | expired | +0.45 |
 | 2026-12-23T17:12 | LTCUSDT | 1h | short | 42.14 | 43.8911 | 39.7500 | 3 | weak | expired | +0.01 |
@@ -61,13 +69,5 @@ Updated 2026-12-25T19:46 UTC · since 2026-10-12
 | 2026-12-19T13:09 | XLMUSDT | 1h | long | 0.1202 | 0.113571 | 0.127500 | C | mixed | stopped | -1.04 |
 | 2026-12-19T13:09 | BCHUSDT | 1h | short | 185.0 | 189.711 | 178.170 | 1 | weak | target | +1.37 |
 | 2026-12-19T13:09 | LTCUSDT | 1h | short | 43.18 | 44.1168 | 41.2806 | 1 | weak | stopped | -1.09 |
-| 2026-12-19T13:09 | DOTUSDT | 1h | long | 0.594 | 0.579000 | 0.610000 | 3 | mixed | stopped | -1.08 |
-| 2026-12-19T13:09 | TRXUSDT | 1h | short | 0.2833 | 0.283882 | 0.275807 | A | strong | expired | +4.19 |
-| 2026-12-19T06:08 | AAVEUSDT | 1h | long | 96.26 | 95.3529 | 98.0200 | B | strong | stopped | -1.21 |
-| 2026-12-19T06:08 | BCHUSDT | 1h | short | 186.5 | 188.786 | 177.750 | 1 | weak | stopped | -1.16 |
-| 2026-12-19T06:08 | LINKUSDT | 1h | short | 8.003 | 8.14311 | 7.83168 | A | mixed | target | +1.11 |
-| 2026-12-19T06:08 | ADAUSDT | 1h | short | 0.1357 | 0.136711 | 0.134508 | 4 | weak | target | +0.91 |
-| 2026-12-19T06:08 | SOLUSDT | 1h | short | 60.19 | 60.8414 | 59.0454 | 4 | weak | target | +1.57 |
-| 2026-12-18T21:06 | AAVEUSDT | 1h | long | 94.37 | 93.6007 | 96.4485 | 5 | mixed | target | +2.45 |
 
 All signals: [signals.json](signals.json) · totals: [summary.json](summary.json)
