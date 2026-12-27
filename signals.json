@@ -15,7 +15,9 @@
   "candleOpen": "2026-12-26T18:00:00.000Z",
   "madeAt": "2026-12-26T18:01:34.757646Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "stopped",
+  "exit": 0.04601178571428571,
+  "closedAt": "2026-12-27T05:00:00.000Z"
  },
  {
   "symbol": "BCHUSDT",
