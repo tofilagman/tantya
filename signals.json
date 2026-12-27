@@ -51,7 +51,9 @@
   "candleOpen": "2026-12-27T16:00:00.000Z",
   "madeAt": "2026-12-27T16:04:19.037779Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "stopped",
+  "exit": 96.13142857142856,
+  "closedAt": "2026-12-27T18:00:00.000Z"
  },
  {
   "symbol": "UNIUSDT",
@@ -213,7 +215,9 @@
   "candleOpen": "2026-12-27T16:00:00.000Z",
   "madeAt": "2026-12-27T16:04:19.037779Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "stopped",
+  "exit": 0.04904892857142857,
+  "closedAt": "2026-12-27T18:00:00.000Z"
  },
  {
   "symbol": "XRPUSDT",
@@ -303,7 +307,9 @@
   "candleOpen": "2026-12-27T16:00:00.000Z",
   "madeAt": "2026-12-27T16:04:19.037779Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "stopped",
+  "exit": 1608.7828571428572,
+  "closedAt": "2026-12-27T18:00:00.000Z"
  },
  {
   "symbol": "BTCUSDT",
@@ -359,7 +365,9 @@
   "candleOpen": "2026-12-26T18:00:00.000Z",
   "madeAt": "2026-12-26T18:01:34.757646Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "stopped",
+  "exit": 189.35,
+  "closedAt": "2026-12-27T18:00:00.000Z"
  },
  {
   "symbol": "DOTUSDT",
