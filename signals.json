@@ -125,7 +125,9 @@
   "candleOpen": "2026-12-27T16:00:00.000Z",
   "madeAt": "2026-12-27T16:04:19.037779Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "target",
+  "exit": 42.05918,
+  "closedAt": "2026-12-27T21:00:00.000Z"
  },
  {
   "symbol": "DOTUSDT",
@@ -405,7 +407,9 @@
   "candleOpen": "2026-12-26T18:00:00.000Z",
   "madeAt": "2026-12-26T18:01:34.757646Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "stopped",
+  "exit": 5.665285714285714,
+  "closedAt": "2026-12-28T00:00:00.000Z"
  },
  {
   "symbol": "TRXUSDT",
