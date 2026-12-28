@@ -33,7 +33,9 @@
   "candleOpen": "2026-12-28T08:00:00.000Z",
   "madeAt": "2026-12-28T08:00:12.491278Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "target",
+  "exit": 92.13195999999999,
+  "closedAt": "2026-12-28T12:00:00.000Z"
  },
  {
   "symbol": "NEARUSDT",
@@ -69,7 +71,9 @@
   "candleOpen": "2026-12-28T08:00:00.000Z",
   "madeAt": "2026-12-28T08:00:12.491278Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "stopped",
+  "exit": 0.10988928571428572,
+  "closedAt": "2026-12-28T12:00:00.000Z"
  },
  {
   "symbol": "BCHUSDT",
@@ -123,7 +127,9 @@
   "candleOpen": "2026-12-28T08:00:00.000Z",
   "madeAt": "2026-12-28T08:00:12.491278Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "stopped",
+  "exit": 40.17607142857143,
+  "closedAt": "2026-12-28T13:00:00.000Z"
  },
  {
   "symbol": "DOTUSDT",
@@ -399,7 +405,9 @@
   "candleOpen": "2026-12-27T16:00:00.000Z",
   "madeAt": "2026-12-27T16:04:19.037779Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "stopped",
+  "exit": 0.10913214285714286,
+  "closedAt": "2026-12-28T16:00:00.000Z"
  },
  {
   "symbol": "LTCUSDT",
@@ -417,7 +425,9 @@
   "candleOpen": "2026-12-27T16:00:00.000Z",
   "madeAt": "2026-12-27T16:04:19.037779Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "target",
+  "exit": 40.28,
+  "closedAt": "2026-12-28T12:00:00.000Z"
  },
  {
   "symbol": "LTCUSDT",
