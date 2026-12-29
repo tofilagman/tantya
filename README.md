@@ -4,15 +4,15 @@ Every setup the Tantya Elliott Wave engine produces on 20 Binance pairs (1h, 4h)
 
 Rules: enter at the price when the signal is published; stop beyond the invalidation level (+½ ATR); take profit at TP1; a candle touching both counts as the stop; closed at market after 50 candles. Net R deducts 0.1% taker fees on entry and exit. Not financial advice — an out-of-sample test before launch found **no edge** after fees.
 
-Updated 2026-12-28T18:56 UTC · since 2026-10-12
+Updated 2026-12-29T02:21 UTC · since 2026-10-12
 
 | | Closed | Open | Hit rate | Avg R | Avg net R | Total net R | Max DD (R) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| **All** | 756 | 21 | 26% | -0.13 | -0.26 | -198.5 | 219.9 |
-| 1h | 626 | 10 | 29% | -0.05 | -0.20 | -127.9 | 160.1 |
+| **All** | 757 | 20 | 27% | -0.12 | -0.26 | -196.9 | 219.9 |
+| 1h | 627 | 9 | 29% | -0.05 | -0.20 | -126.3 | 160.1 |
 | 4h | 130 | 11 | 17% | -0.48 | -0.54 | -70.6 | 71.9 |
 | Evidence strong | 85 | 3 | 19% | -0.24 | -0.44 | -37.5 | 49.8 |
-| Evidence mixed | 266 | 2 | 31% | -0.08 | -0.22 | -59.0 | 66.7 |
+| Evidence mixed | 267 | 1 | 31% | -0.07 | -0.21 | -57.4 | 66.7 |
 | Evidence weak | 405 | 16 | 24% | -0.13 | -0.25 | -102.0 | 114.5 |
 
 ## Latest signals
@@ -24,7 +24,7 @@ Updated 2026-12-28T18:56 UTC · since 2026-10-12
 | 2026-12-28T08:00 | NEARUSDT | 4h | long | 2.093 | 2.00457 | 2.36300 | C | weak | open | — |
 | 2026-12-28T08:00 | XLMUSDT | 1h | long | 0.1108 | 0.109889 | 0.111910 | 4 | weak | stopped | -1.24 |
 | 2026-12-28T08:00 | BCHUSDT | 4h | long | 179.8 | 147.850 | 215.900 | 3 | weak | open | — |
-| 2026-12-28T08:00 | BCHUSDT | 1h | long | 179.8 | 177.879 | 183.231 | A | mixed | open | — |
+| 2026-12-28T08:00 | BCHUSDT | 1h | long | 179.8 | 177.879 | 183.231 | A | mixed | target | +1.60 |
 | 2026-12-28T08:00 | LTCUSDT | 1h | long | 40.69 | 40.1761 | 41.6850 | 2 | weak | stopped | -1.16 |
 | 2026-12-28T08:00 | DOTUSDT | 1h | long | 0.515 | 0.505643 | 0.527000 | C | weak | open | — |
 | 2026-12-28T08:00 | AVAXUSDT | 1h | long | 5.541 | 5.47925 | 5.74155 | A | strong | open | — |
