@@ -15,7 +15,9 @@
   "candleOpen": "2026-12-28T08:00:00.000Z",
   "madeAt": "2026-12-28T08:00:12.491278Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "target",
+  "exit": 0.0466085,
+  "closedAt": "2026-12-29T05:00:00.000Z"
  },
  {
   "symbol": "AAVEUSDT",
@@ -149,7 +151,9 @@
   "candleOpen": "2026-12-28T08:00:00.000Z",
   "madeAt": "2026-12-28T08:00:12.491278Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "target",
+  "exit": 0.527,
+  "closedAt": "2026-12-29T04:00:00.000Z"
  },
  {
   "symbol": "AVAXUSDT",
@@ -293,7 +297,9 @@
   "candleOpen": "2026-12-28T08:00:00.000Z",
   "madeAt": "2026-12-28T08:00:12.491278Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "target",
+  "exit": 1586.02874,
+  "closedAt": "2026-12-29T04:00:00.000Z"
  },
  {
   "symbol": "BTCUSDT",
