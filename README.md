@@ -4,16 +4,16 @@ Every setup the Tantya Elliott Wave engine produces on 20 Binance pairs (1h, 4h)
 
 Rules: enter at the price when the signal is published; stop beyond the invalidation level (+½ ATR); take profit at TP1; a candle touching both counts as the stop; closed at market after 50 candles. Net R deducts 0.1% taker fees on entry and exit. Not financial advice — an out-of-sample test before launch found **no edge** after fees.
 
-Updated 2026-12-29T10:48 UTC · since 2026-10-12
+Updated 2026-12-29T18:46 UTC · since 2026-10-12
 
 | | Closed | Open | Hit rate | Avg R | Avg net R | Total net R | Max DD (R) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| **All** | 760 | 17 | 27% | -0.11 | -0.25 | -188.4 | 219.9 |
-| 1h | 630 | 6 | 29% | -0.04 | -0.19 | -117.8 | 160.1 |
+| **All** | 761 | 16 | 27% | -0.11 | -0.25 | -189.5 | 219.9 |
+| 1h | 631 | 5 | 29% | -0.04 | -0.19 | -118.9 | 160.1 |
 | 4h | 130 | 11 | 17% | -0.48 | -0.54 | -70.6 | 71.9 |
 | Evidence strong | 85 | 3 | 19% | -0.24 | -0.44 | -37.5 | 49.8 |
 | Evidence mixed | 267 | 1 | 31% | -0.07 | -0.21 | -57.4 | 66.7 |
-| Evidence weak | 408 | 13 | 25% | -0.11 | -0.23 | -93.5 | 114.5 |
+| Evidence weak | 409 | 12 | 25% | -0.11 | -0.23 | -94.7 | 114.5 |
 
 ## Latest signals
 
@@ -32,7 +32,7 @@ Updated 2026-12-29T10:48 UTC · since 2026-10-12
 | 2026-12-28T08:00 | LINKUSDT | 1h | long | 7.463 | 7.38521 | 7.84686 | 1 | weak | open | — |
 | 2026-12-28T08:00 | TRXUSDT | 1h | long | 0.285 | 0.281657 | 0.290700 | 3 | weak | open | — |
 | 2026-12-28T08:00 | DOGEUSDT | 4h | long | 0.04704 | 0.0421911 | 0.0566800 | 3 | weak | open | — |
-| 2026-12-28T08:00 | DOGEUSDT | 1h | long | 0.04704 | 0.0464261 | 0.0481300 | C | weak | open | — |
+| 2026-12-28T08:00 | DOGEUSDT | 1h | long | 0.04704 | 0.0464261 | 0.0481300 | C | weak | stopped | -1.15 |
 | 2026-12-28T08:00 | BNBUSDT | 1h | long | 453.8 | 449.864 | 466.679 | 1 | weak | open | — |
 | 2026-12-28T08:00 | ETHUSDT | 1h | long | 1530.73 | 1514.35 | 1586.03 | 1 | weak | target | +3.19 |
 | 2026-12-28T08:00 | BTCUSDT | 1h | long | 47996.56 | 47457.3 | 49547.9 | 1 | weak | open | — |

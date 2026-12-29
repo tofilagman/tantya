@@ -261,7 +261,9 @@
   "candleOpen": "2026-12-28T08:00:00.000Z",
   "madeAt": "2026-12-28T08:00:12.491278Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "stopped",
+  "exit": 0.04642607142857143,
+  "closedAt": "2026-12-29T11:00:00.000Z"
  },
  {
   "symbol": "BNBUSDT",
