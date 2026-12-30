@@ -55,7 +55,9 @@
   "candleOpen": "2026-12-28T08:00:00.000Z",
   "madeAt": "2026-12-28T08:00:12.491278Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "target",
+  "exit": 2.363,
+  "closedAt": "2026-12-30T04:00:00.000Z"
  },
  {
   "symbol": "XLMUSDT",
@@ -171,7 +173,9 @@
   "candleOpen": "2026-12-28T08:00:00.000Z",
   "madeAt": "2026-12-28T08:00:12.491278Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "stopped",
+  "exit": 5.4792499999999995,
+  "closedAt": "2026-12-30T04:00:00.000Z"
  },
  {
   "symbol": "LINKUSDT",
