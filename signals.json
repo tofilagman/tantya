@@ -857,7 +857,9 @@
   "candleOpen": "2026-12-27T16:00:00.000Z",
   "madeAt": "2026-12-27T16:04:19.037779Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "stopped",
+  "exit": 1638.4385714285713,
+  "closedAt": "2026-12-31T04:00:00.000Z"
  },
  {
   "symbol": "ETHUSDT",

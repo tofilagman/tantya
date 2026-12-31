@@ -4,16 +4,16 @@ Every setup the Tantya Elliott Wave engine produces on 20 Binance pairs (1h, 4h)
 
 Rules: enter at the price when the signal is published; stop beyond the invalidation level (+½ ATR); take profit at TP1; a candle touching both counts as the stop; closed at market after 50 candles. Net R deducts 0.1% taker fees on entry and exit. Not financial advice — an out-of-sample test before launch found **no edge** after fees.
 
-Updated 2026-12-31T02:34 UTC · since 2026-10-12
+Updated 2026-12-31T10:40 UTC · since 2026-10-12
 
 | | Closed | Open | Hit rate | Avg R | Avg net R | Total net R | Max DD (R) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| **All** | 778 | 10 | 27% | -0.10 | -0.23 | -182.6 | 219.9 |
+| **All** | 779 | 9 | 27% | -0.10 | -0.24 | -183.7 | 219.9 |
 | 1h | 646 | 1 | 30% | -0.03 | -0.18 | -113.9 | 160.1 |
-| 4h | 132 | 9 | 18% | -0.46 | -0.52 | -68.8 | 71.9 |
+| 4h | 133 | 8 | 18% | -0.46 | -0.53 | -69.9 | 71.9 |
 | Evidence strong | 88 | 2 | 21% | -0.19 | -0.38 | -33.8 | 49.8 |
 | Evidence mixed | 272 | 1 | 31% | -0.08 | -0.22 | -60.7 | 66.7 |
-| Evidence weak | 418 | 7 | 26% | -0.09 | -0.21 | -88.2 | 114.5 |
+| Evidence weak | 419 | 6 | 26% | -0.09 | -0.21 | -89.3 | 114.5 |
 
 ## Latest signals
 
@@ -62,7 +62,7 @@ Updated 2026-12-31T02:34 UTC · since 2026-10-12
 | 2026-12-27T16:04 | XRPUSDT | 4h | short | 0.8057 | 0.838671 | 0.717458 | 1 | mixed | open | — |
 | 2026-12-27T16:04 | XRPUSDT | 1h | short | 0.8057 | 0.827018 | 0.776800 | 3 | weak | target | +1.28 |
 | 2026-12-27T16:04 | BNBUSDT | 4h | short | 470.3 | 506.532 | 353.481 | 5 | strong | open | — |
-| 2026-12-27T16:04 | ETHUSDT | 4h | short | 1600.98 | 1638.44 | 1389.33 | 1 | weak | open | — |
+| 2026-12-27T16:04 | ETHUSDT | 4h | short | 1600.98 | 1638.44 | 1389.33 | 1 | weak | stopped | -1.09 |
 | 2026-12-27T16:04 | ETHUSDT | 1h | short | 1600.98 | 1608.78 | 1571.54 | 1 | weak | stopped | -1.41 |
 | 2026-12-27T16:04 | BTCUSDT | 1h | short | 50005.25 | 50868.0 | 48211.4 | C | mixed | target | +1.97 |
 | 2026-12-26T18:01 | HBARUSDT | 1h | long | 0.04649 | 0.0460118 | 0.0476917 | 1 | weak | stopped | -1.19 |
