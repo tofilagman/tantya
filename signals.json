@@ -69,7 +69,9 @@
   "candleOpen": "2027-01-01T17:00:00.000Z",
   "madeAt": "2027-01-01T17:18:26.003666Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "target",
+  "exit": 5.311,
+  "closedAt": "2027-01-02T01:00:00.000Z"
  },
  {
   "symbol": "TRXUSDT",
@@ -165,7 +167,9 @@
   "candleOpen": "2027-01-01T08:00:00.000Z",
   "madeAt": "2027-01-01T08:08:27.310688Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "stopped",
+  "exit": 0.523825,
+  "closedAt": "2027-01-02T04:00:00.000Z"
  },
  {
   "symbol": "SUIUSDT",
@@ -219,7 +223,9 @@
   "candleOpen": "2027-01-01T08:00:00.000Z",
   "madeAt": "2027-01-01T08:08:27.310688Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "stopped",
+  "exit": 38.91964285714286,
+  "closedAt": "2027-01-02T00:00:00.000Z"
  },
  {
   "symbol": "DOTUSDT",
@@ -273,7 +279,9 @@
   "candleOpen": "2027-01-01T08:00:00.000Z",
   "madeAt": "2027-01-01T08:08:27.310688Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "stopped",
+  "exit": 0.12043928571428571,
+  "closedAt": "2027-01-02T01:00:00.000Z"
  },
  {
   "symbol": "DOGEUSDT",
@@ -407,7 +415,9 @@
   "candleOpen": "2027-01-01T08:00:00.000Z",
   "madeAt": "2027-01-01T08:08:27.310688Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "target",
+  "exit": 1528.67,
+  "closedAt": "2027-01-02T01:00:00.000Z"
  },
  {
   "symbol": "BTCUSDT",
@@ -1233,7 +1243,9 @@
   "candleOpen": "2026-12-27T16:00:00.000Z",
   "madeAt": "2026-12-27T16:04:19.037779Z",
   "engine": "5288a7a",
-  "status": "open"
+  "status": "target",
+  "exit": 0.7174576,
+  "closedAt": "2027-01-02T04:00:00.000Z"
  },
  {
   "symbol": "XRPUSDT",
